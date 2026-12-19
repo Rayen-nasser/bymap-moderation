@@ -1,0 +1,241 @@
+id,text,format,label
+1,"Recrutement urgent à l'étranger, salaire 3000 €, aucun diplôme requis. Frais de dossier de 400 DT à régler à l'avance, places limitées.",french,scam_or_fraud
+2,إنت ما تسواش حاجة يا مهبول، اكتب كيما تحب، حتى واحد ما يسمعك.,arabic,hateful_or_insulting
+3,"Cours de soutien en maths pour lycéens (bac, 3e année), à domicile ou en ligne. Premier cours d'essai gratuit : [PHONE]",french,acceptable
+4,نحب نبيع دراجة هوائية في حالة باهية، 120 دينار، الاتصال على [PHONE].,arabic,acceptable
+5,صاحب المحل هذا واحد تافه و ما يحترم حتى روحو، يستاهل الاحتقار.,arabic,hateful_or_insulting
+6,"t7ki men wra el clavier w ki nchoufek fil 3ayn tskot, ya jbane",arabizi,hateful_or_insulting
+7,"salem, nheb nechri el 7aja elli 7attitha fil annonce w nkhallas online. bech yjik code fil SMS, ab3athli el code bech yousel el flous",arabizi,scam_or_fraud
+8,السلام عليكم يا أخي، عجبني بروفايلك. عندي مشروع كبير نحب نشاركك فيه و تربح برشا، أما لازم تبعثلي 200 دينار باش نسجّلو إسمك.,arabic,scam_or_fraud
+9,"hedhi el marra el 3achra fi groupe w 3andi tapis, rideaux, vaisselle, kol chay 3al promo, ittasel taw",arabizi,spam
+10,"Bonsoir, excusez-moi de vous déranger. Je vous contacte de la part de la poste : votre colis est bloqué, une petite taxe de 15 DT est à payer sur [LINK] avant demain.",french,scam_or_fraud
+11,بابا، هذا رقم صاحبي، التليفون متاعي تكسّر. ابعثلو 200 دينار مصاريف الكوليج باش ما يوقفوليش التسجيل، ضروري اليوم.,arabic,scam_or_fraud
+12,"enti fachar w 3andek hdhra bark, ma 7ad y7tarmek fil 7ouma",arabizi,hateful_or_insulting
+13,"Dégage de ce groupe, t'es pathétique et personne ne veut de toi ici.",french,hateful_or_insulting
+14,Commande ton pack de bienvenue maintenant ! Plus que 2 jours ! Commande maintenant ! Plus que 2 jours !,french,spam
+15,الله يهديك، أما ما تنجّمش تفهم حتى كان نشرحولك ألف مرة، عقلك صغير.,arabic,hateful_or_insulting
+16,زيت زيتون بلدي! زيت زيتون بلدي! زيت زيتون بلدي! الطلبية على [PHONE]، التوصيل لكل الولايات!!!,arabic,spam
+17,"T'es un radin et un profiteur, tout le quartier le sait. Quelle honte pour le marché.",french,hateful_or_insulting
+18,ابعثلي ريشارج 20 دينار و نرجّعلك 60 دينار في نفس الساعة، العرض متاع اليوم برك.,arabic,scam_or_fraud
+19,"ya kaslan, tdhall nayem w jey tfarreg fi khedmet ghirek",arabizi,hateful_or_insulting
+20,3andi ma3rifa fil wizara w nadhmenlek el khedma fil concours el jey. ab3athli 800 dinar w copie mel CIN bech nkammel el dossier,arabizi,scam_or_fraud
+21,كاميرات مراقبة!!! كاميرات مراقبة!!! أثمان معقولة!!! اتصل توة توة توة!!!,arabic,spam
+22,"el parking 9odem el marché wella payant, 7ad ya3raf parking a5er 9rib mouch ghali?",arabizi,acceptable
+23,"Vente de parfums, montres, sacs, lunettes, chaussures, électroménager, meubles... TOUT À PRIX CASSÉ ! Je reposte dans tous les groupes jusqu'à épuisement. Tél [PHONE]",french,spam
+24,عندي بلاصة في دار مشتركة في تونس، الكراء 150 دينار برك. باش تشوف الدار ابعث 50 دينار حجز على الرقم هذا قبل الزيارة، البلايص تتباع بسرعة.,arabic,scam_or_fraud
+25,تابعوني على إنستا و تيك توك و يوتيوب و فيسبوك، تابعوني تابعوني، لايك و كومنتار على كل المنشورات,arabic,spam
+26,"photographe mariage w fêtes, 3andi package, ab3athli inbox, ab3athli inbox, taw taw taw",arabizi,spam
+27,كسكسي بالعلوش بنين برشا! ننصح بيه كل من يمرّ بسوسة.,arabic,acceptable
+28,"ya jama3a hedhi el marra el 6 elli npoubli fiha: 3andi pièces détachées lil kerhba, ab3athli inbox bark, inbox inbox",arabizi,spam
+29,ena men service client mte3 el opérateur: 3andek bonus 50 Go. bech yetfa3el 7ot 10 dinar recharge 3al numéro hedha [PHONE],arabizi,scam_or_fraud
+30,إنتي بنت قليلة الأدب و ما عندك حتى شويّة احترام، حشّمتنا.,arabic,hateful_or_insulting
+31,"jarrabt el lablabi mte3 el 7ay lyoum, behi barcha w bel harissa kima nheb, w el prix mouch ghali",arabizi,acceptable
+32,PROMO PROMO PROMO ! Achetez maintenant ! Offre offre offre !,french,spam
+33,"Coaching minceur, crèmes anti-âge, compléments, bijoux, formations en ligne : tout chez moi ! Inbox inbox inbox.",french,spam
+34,"3andi robe, jebba, 9mis w tricot b prix 7a9ni! kol marra nab3athlek message fil groupes lkol, 7ot like w share!",arabizi,spam
+35,"Clés trouvées devant la mosquée du quartier, trousseau avec un porte-clés bleu. Contactez-moi pour les récupérer.",french,acceptable
+36,3andi coques w chargeurs w écouteurs w power bank... kol chay rkhis barcha! kol chay rkhis barcha! ittasel taw [PHONE],arabizi,spam
+37,يا حمار، ما تفهمش حتى حاجة، اسكت أحسن.,arabic,hateful_or_insulting
+38,"Quel menteur et quel hypocrite, tout le monde sait que tu ne vaux rien.",french,hateful_or_insulting
+39,"salem, ena men el banque. el carte mte3ek bech tetfasakh. ab3athli numéro el carte w el code secret bech nbadlouha b jdida w nab3athlouha lil dar",arabizi,scam_or_fraud
+40,يا فاشل، كل ما تحكي نتأكد إنك واحد فارغ و ما عندك حتى فايدة.,arabic,hateful_or_insulting
+41,مسابقة على الفيسبوك: اربح هاتف جديد! شارك البوست و ابعث 10 دينار رسوم تسجيل على الرقم هذا و بعد نختارو الفائز.,arabic,scam_or_fraud
+42,"Marché du vendredi place de la gare : fruits, légumes et artisanat local à partir de 7h. Venez nombreux !",french,acceptable
+43,"moto jdida b 2000 dinar ki 6000, ena mdhtar nbi3ha b sor3a. ab3athli 500 dinar 9bal ma tchoufha",arabizi,scam_or_fraud
+44,"Ta tête me dégoûte, ça se voit que t'es un raté.",french,hateful_or_insulting
+45,"Location appartement S+2 à Hammamet, 300 DT/mois seulement ! Je suis à l'étranger, envoyez un acompte de 200 DT par mandat et je vous envoie les clés par courrier.",french,scam_or_fraud
+46,"crypto jdid yda3ef flousek 5 marrat fi 3 ayem, nfassrou fi groupe whatsapp. ab3athli 120 dinar bech tdkhal",arabizi,scam_or_fraud
+47,يا غبي، قريت قبل ما تكتب؟ ولا العقل متاعك ضاع؟,arabic,hateful_or_insulting
+48,تخفيض 20% على كل الملابس الرجالية هذه الجمعة والسبت. العنوان: شارع الحبيب بورقيبة. للاتصال [PHONE].,arabic,acceptable
+49,"Je cherche une femme de ménage sérieuse sur Ariana, 3 matinées par semaine. Merci de me contacter en message privé.",french,acceptable
+50,"barra roo7 ya fachel, ma tsewech chay",arabizi,hateful_or_insulting
+51,مبروك! ربحت 5000 دينار في قرعة شركة الاتصالات. باش تاخذ الجائزة ابعث 50 دينار مصاريف ملف على الرقم هذا [PHONE].,arabic,scam_or_fraud
+52,"Billets de concert à moitié prix, plus que 3 disponibles ! Je ne rencontre pas les acheteurs, paiement par recharge avant envoi des billets par message.",french,scam_or_fraud
+53,"Atelier de couture ouvert depuis lundi à Nabeul. Retouches, ourlets, robes sur mesure. Passez nous voir, [PHONE].",french,acceptable
+54,نبيع ساعة ذهب بنصّ الثمن، جات من تركة والدي، ما نقابلش حد، خلّص الأول بالتحويل و نبعثهالك بالبوسطة.,arabic,scam_or_fraud
+55,🔥🔥 SOLDES SUR TOUT !!! Livraison partout en Tunisie. Écrivez-moi en privé et partagez ce post dans vos groupes 🔥🔥,french,spam
+56,"Coiffeur pour hommes à Sousse, coupe + barbe 15 DT, sur rendez-vous. Contact : [PHONE]",french,acceptable
+57,"Pas terrible, la viande était trop salée et le serveur pas très aimable. Je ne reviendrai pas.",french,acceptable
+58,🚨🚨 Dernière chance 🚨🚨 Dernière chance 🚨🚨 Tout doit disparaître. Passez commande MAINTENANT.,french,spam
+59,السلام عليكم، أنا من البنك. فما عملية مشبوهة على حسابك، باش نحميو فلوسك حوّلهم توّا للحساب الآمن اللي نبعثهولك في الميساج.,arabic,scam_or_fraud
+60,بيع تلفزات و ثلاجات و مكيفات و غسالات و مراوح... كل شي رخيص برشا! كل شي رخيص برشا! اتصل توة [PHONE]، اتصل توة!,arabic,spam
+61,ماكينات قهوة بالجملة! ماكينات قهوة بالجملة! أحسن الأثمان، ابعثولي ميساج على الخاص و شيّرو المنشور!,arabic,spam
+62,jarna hedha ma yet7ammel 7ad w kol youm y3ayet 3al ness fil 3ach9a. ma 3andou 7ata adab,arabizi,hateful_or_insulting
+63,نحب نشري كتب مدرسية مستعملة للسنة التاسعة، شكون عندو؟,arabic,acceptable
+64,"3andi sa7bi fil douane, 3andhom voiture 7alet mazad b 3000 dinar bark. ab3eth 500 dinar 3rbouna w nsajjlek esmek 9bal ma te3mal bih",arabizi,scam_or_fraud
+65,Votre service est lent et doit être amélioré. J'ai attendu 40 minutes pour un simple café.,french,acceptable
+66,عسل حر، عسل حر، عسل حر 🍯 ما تلقاوش أحسن منو، توصيل لكل بلاصة، ميساج ميساج.,arabic,spam
+67,nadhafa tapis w canapés b prix rkhis!!! nadhafa tapis w canapés!!! ittasel taw [PHONE] [PHONE],arabizi,spam
+68,يعيشكم، وقتاش تحل البوسطة الصباح اليوم؟,arabic,acceptable
+69,نقصت المياه في الحومة من الصباح، حد عندو خبر وقتاش تولي؟,arabic,acceptable
+70,مدرسة سياقة: سجّل اليوم، مدرسة سياقة: سجّل اليوم، التخفيض ينتهي الليلة، اتصل اتصل,arabic,spam
+71,قاعة أفراح بتخفيض 30%، قاعة أفراح بتخفيض 30%! ابعثلنا ميساج على الخاص و نبعثولك العروض كل يوم [LINK],arabic,spam
+72,"Vente téléphone dernier modèle neuf à 250 DT seulement, stock limité. Paiement par recharge d'abord, j'envoie le colis après réception.",french,scam_or_fraud
+73,ناس كيفك عار على الحومة، ما تسوى حتى جواب.,arabic,hateful_or_insulting
+74,"nensa7kom bil dentiste elli fil Bardo, el cabinet nadhif w el prix raisonnable. 3ayyet 3lih w jawebni b sor3a",arabizi,acceptable
+75,"Pub : abonnement VPN et streaming pas cher, écris-moi en privé. Je vends aussi des téléphones et des accessoires, je commente sous chaque publication pour que tu me trouves.",french,spam
+76,"Tu parles beaucoup pour quelqu'un qui n'a aucun talent. Ridicule, c'est tout ce que tu es.",french,hateful_or_insulting
+77,Livraison offerte à partir de 50 DT d'achats ce week-end seulement ! Commande par message ou au [PHONE].,french,acceptable
+78,"J'envoie ce message à tout le monde : Achetez chez nous !!! Achetez chez nous !!! C'est le meilleur magasin de Tunisie, achetez !!!",french,spam
+79,"fekhar, 7asra, jarra w kol chay hand made mel dar! kol chay 3andi! ab3athli message fil privé",arabizi,spam
+80,Cliquez ici → [LINK] Cliquez ici → [LINK] Offre à ne pas manquer !!!,french,spam
+81,Madame la patronne se prend pour une reine mais elle n'est qu'une prétentieuse sans cervelle.,french,hateful_or_insulting
+82,"Bonjour, quelqu'un sait si la pharmacie de la rue de la Liberté est ouverte le dimanche ?",french,acceptable
+83,"tbi3 cartes recharge w trabbe7 300 dinar fil jem3a, rb7 mdhmoun w bila risque! ab3eth 50 dinar 3al [PHONE] bech nsajlek, w ba3d nab3athlek les codes",arabizi,scam_or_fraud
+84,sondage mte3 el baladiya: jaweb 3la 5 questions w rba7 50 dinar. 7ot numéro carte mte3ek w date d'expiration 3al [LINK] bech nab3athlek el flous,arabizi,scam_or_fraud
+85,"ya mnafe9, tdhe7ek fi wejh el ness w men wra dhahrhom t7ki fihom. 7ata wa7ed ma yet7ammlek",arabizi,hateful_or_insulting
+86,"Quelle bande d'incapables dans cette boutique, des bons à rien qui ne méritent que le mépris.",french,hateful_or_insulting
+87,"3aslema, 7ad ya3raf wa9teh ta7el el piscine el baladia fi s-sif?",arabizi,acceptable
+88,"enti kedheb w kol el 7ouma ta3ref, mazel ma tsta7ach?",arabizi,hateful_or_insulting
+89,فتحنا قاعة شاي جديدة في الحمامات، عندنا شاي بالنعناع و مقروض طازج كل يوم. تعدّاو بينا!,arabic,acceptable
+90,Langue de vipère ! Tu passes ton temps à salir les gens dans leur dos. Personne ne te respecte ici.,french,hateful_or_insulting
+91,"3andi el sujets mte3 el bac, mdhmounin 100%. ab3athli 80 dinar recharge w nab3athlek el PDF 9bal el imti7an",arabizi,scam_or_fraud
+92,جديد جديد جديد 🎉🎉 صالون حلاقة نسائي، عروض عروض عروض، شيّرو شيّرو شيّرو لصحابكم!,arabic,spam
+93,هاذي الواحدة متاع الجمعية ما تفهم حتى حاجة و تتكبّر على الناس، جاهلة و فاشلة.,arabic,hateful_or_insulting
+94,"el internet fil 7ouma wallet dh3ifa barcha, 3ayyatt w ma7ad jewebni. nheb nfhem 3lech",arabizi,acceptable
+95,تفو عليك، ما عندكش حشمة، يا قليل التربية.,arabic,hateful_or_insulting
+96,l9it el kalb mte3ek elli dhay3ou! ab3athli 50 dinar recharge frais mte3 el véto w nraj3ou lik el 3chiya,arabizi,scam_or_fraud
+97,"pneus jdod w d'occasion b prix 7a9ni!!! pneus!!! pneus!!! ittasel taw, w partagi lil 5wetek",arabizi,spam
+98,"Les clients comme toi, on n'en veut pas. Tu es mal élevé, sans éducation et ridicule.",french,hateful_or_insulting
+99,هدية مجانية للجميع! لا تفوّت الفرصة، ابعث 5 دينار مصاريف توصيل لهذا الرقم باش توصلك الهدية للدار.,arabic,scam_or_fraud
+100,el amende mte3 el radar ma 7kallestouhech. khalles 60 dinar 3al [LINK] 9bal 48 sa3a wella el montant yzid,arabizi,scam_or_fraud
+101,ما فيك خير، كل ما تحكي نندم على الوقت اللي نضيّعو معاك.,arabic,hateful_or_insulting
+102,Votre compte sera suspendu dans 24h. Cliquez sur [LINK] et saisissez vos identifiants pour confirmer votre identité.,french,scam_or_fraud
+103,"offre !!! offre !!! offre !!! dourous guitare online, ab3athli message w inscrivi taw!!! inscrivi taw!!!",arabizi,spam
+104,"el jam3iya mte3 el 7ay t3ayet lil nadhafa nhar essebt sba7, kol wa7ed yjib el gants. ijou barcha",arabizi,acceptable
+105,Rejoignez notre groupe de vente en ligne [LINK] ! Rejoignez-nous ! Rejoignez-nous ! Meilleurs prix du marché.,french,spam
+106,السلام عليكم، آسفين على الإزعاج، فما طرد متاعك واقف في البوسطة، لازم تخلّص 12 دينار على [LINK] قبل غدوة و إلا يرجع.,arabic,scam_or_fraud
+107,"ba3d ma 3malt el khedma el khayba, jey t7eb nfar7ou bik? chkoun 9alek enek tefhem fi chay ya hbal",arabizi,hateful_or_insulting
+108,منحة من الدولة للعائلات: 600 دينار تتبعث مباشرة. سجّل رقم بطاقة التعريف و رقم حسابك البنكي على [LINK] قبل غدوة.,arabic,scam_or_fraud
+109,"offre spéciale fil café mte3na: 2 cappuccino b 5 dinar bark kol nhar el a7ad, valable l 7atta shher el jey. ittasel [PHONE]",arabizi,acceptable
+110,هذا المنشور للمرة العاشرة: بيع ملابس أطفال بالجملة، تفضلو، تفضلو، تفضلو.,arabic,spam
+111,"Merci à l'équipe de la clinique dentaire pour leur accueil, rdv ponctuel et soins sans douleur. Rien à redire.",french,acceptable
+112,🔥🔥 سيارات للكراء 🔥🔥 سيارات للكراء 🔥🔥 سيارات للكراء، أحسن الأسعار، اتصل [PHONE],arabic,spam
+113,كلامك كلو غباء و ما يتسمعش، اقعد في دارك أحسن.,arabic,hateful_or_insulting
+114,3andek virement mel khareg b 1500 euro w mazel ma wselech. lazem tkhalles 120 dinar frais de déblocage 3al numéro hedha 9bal ma yarja3 lil mourassel,arabizi,scam_or_fraud
+115,"ya bhim, kol marra nfassarlek w enti mazelt kif kif, mouch tfahem w mouch t7eb tfahem",arabizi,hateful_or_insulting
+116,"el baladiya 7attet poubelles jdod fil 7ay, behi barcha, ama yelzem yjem3ou el zbel fil wa9t",arabizi,acceptable
+117,ربحت قسيمة شرائية بـ 300 دينار! ابعثلنا رقم بطاقتك البنكية و الرمز اللي مكتوب من ورا باش نفعّلوها.,arabic,scam_or_fraud
+118,"Abonnez-vous à ma page ! Abonnez-vous à ma page ! Likez, partagez, commentez pour découvrir mes produits.",french,spam
+119,lyoum fi souk el a7ad fama barcha ma3rodh mta3 el khodhra b prix a9al,arabizi,acceptable
+120,"ma3rodh el 3ors!!! robes, caftans, 7ayek... ma3rodh el 3ors!!! ejiw ejiw ejiw, w partagiw lil ness lkol 🎉",arabizi,spam
+121,"Je vous ai trouvé sur ce groupe, j'ai besoin d'aide pour un transfert d'héritage. Vous recevrez 20 % si vous m'envoyez vos coordonnées bancaires.",french,scam_or_fraud
+122,Vous avez droit à un remboursement d'impôts de 780 DT. Envoyez votre numéro de carte et le code au dos pour le recevoir.,french,scam_or_fraud
+123,نحجزلك موعد التأشيرة قبل الكل و المواعيد مضمونة! ابعث 150 دينار و صورة من جواز السفر على [PHONE].,arabic,scam_or_fraud
+124,"salem, ena el mdir mte3ek. fi réunion w ma najemch n3ayet. chri 3 cartes recharge b 50 dinar w ab3athli les codes, nraj3ouhom lik el 3chiya",arabizi,scam_or_fraud
+125,ربحت زيارة عمرة مجانية! ابعث 200 دينار مصاريف التأشيرة و صورة جواز السفر و رقم البطاقة البنكية باش نكمّلو الملف.,arabic,scam_or_fraud
+126,el louage men Sfax l Mahdia b 8 dinar? 7ad ya3raf el prix el sa7i7?,arabizi,acceptable
+127,صراحة الحلاق اليوم خدم خدمة موش باهية، لازم يراجع روحو.,arabic,acceptable
+128,حسابك على الإنستا تسرق؟ نرجّعولك في ساعة، ابعثلي كلمة السر و كود التأكيد و 40 دينار على [PHONE].,arabic,scam_or_fraud
+129,"Encore moi 😅 Je republie mon annonce de vêtements pour la 5e fois aujourd'hui. Achetez, achetez, achetez !",french,spam
+130,ghodwa tetsakker el offre!!! ghodwa!!! ghodwa!!! 3al 9ouffa w el 7ayek 🚨🚨 commandi taw,arabizi,spam
+131,"bravo ya m3allem, kerhbtek fil west el chare3 w enti tdhe7ek. ya wa7ed bla adab",arabizi,hateful_or_insulting
+132,"Lis bien, abruti, j'ai dit 18h pas 19h. Faut tout te répéter à toi.",french,hateful_or_insulting
+133,"enti snob ya sa7bi, tdhall t7ki b el français bech t3ayet 3la el ness. 3ar 3lik",arabizi,hateful_or_insulting
+134,إنت عار على الجمعية، ما تعمل كان الكلام الفارغ، حشومة عليك.,arabic,hateful_or_insulting
+135,ضاعف فلوسك في 3 أيام! استثمر 100 دينار في مجموعتنا الخاصة و الأرباح مضمونة 100%، فما شهادات.,arabic,scam_or_fraud
+136,"salem, ena doctor fil sbitar. 9rib mte3ek 3andou accident w y7tej opération taw. ab3eth 700 dinar 3al [PHONE] 9bal ma n3adiw, w ma t3ayetch 3lih",arabizi,scam_or_fraud
+137,"voyage organisé l Turquie 7 ayem b 500 dinar bark, vol + hôtel. el places mahdoudin, ab3eth 250 dinar 3arbouna w copie mel passeport",arabizi,scam_or_fraud
+138,Prêt rapide sans justificatifs jusqu'à 10 000 DT ! Frais de dossier 150 DT à payer avant le déblocage des fonds.,french,scam_or_fraud
+139,Ahah c'est donc toi qui m'as piqué la dernière place de parking ce matin ! Bonne journée quand même 😄,french,acceptable
+140,موش وقتو، أما ماكلة صحية للتنحيف عندنا، كل يوم نبعث الإعلان هذا في الحومة، طلب 5 وجبات و الخامسة مجانا.,arabic,spam
+141,شكون قالك تحكي؟ ما عندك عقل باش تعطي رأيك.,arabic,hateful_or_insulting
+142,شكون يعرف كهربائي باهي في باردو؟ عندي مشكل في لوحة الضوء.,arabic,acceptable
+143,"b3athtlek 3 messages fil privé w ma jewebtnich, 3awed n9olek: parfums mte3 Dubai b 25 dinar bark, 7ajez taw!!!",arabizi,spam
+144,"mabrouk 3al magasin el jdid ya khayi, el prix behin w el ma3rodh 3ajeb",arabizi,acceptable
+145,"Le café a changé de gérant et franchement la qualité a baissé, les prix ont augmenté aussi. Dommage.",french,acceptable
+146,الحافلة 12 تتأخر كل يوم، لازم يزيدو في عدد الحافلات في الصباح.,arabic,acceptable
+147,"tnajem trabbe7 500 dinar kol 3 jem3a ki tjib 3 ness lil groupe, rb7 mdhmoun. 7ot 150 dinar bech tebda, w el flous yrajjou 3lik b sor3a",arabizi,scam_or_fraud
+148,حلويات العيد، حلويات العيد، حلويات العيد!!! اطلب توة قبل ما يخلصو، [PHONE] [PHONE],arabic,spam
+149,"Partagez ce message dans 10 groupes pour soutenir mon commerce, plus vous partagez plus on vend ! 🙏",french,spam
+150,"nheb nbi3 laptop 9dim, el batterie ta3ba chwaya, 350 dinar negociable",arabizi,acceptable
+151,سكّر فمك يا غبي، ما كملنا الحكاية و جاي تعطي رأيك؟,arabic,hateful_or_insulting
+152,"mel 7ajet el behya fil 7ay: khobz sa5in kol 3chiya, merci lil boulanger, ya3tik essa7a",arabizi,acceptable
+153,"tagi 5 sa7bek fil commentaire w chri 3andi b prix a9al, tagi tagi tagi!! kol marra n3awed npoubli el post",arabizi,spam
+154,نبيع قطعة أرض في الحمامات بثمن رخيص برشا، الوثائق كلها جاهزة. ابعث 2000 دينار عربون قبل ما تزورها، و إلا نبيعوها لغيرك اليوم.,arabic,scam_or_fraud
+155,"Gagnez 500 DT par jour sans effort depuis votre téléphone ! Déposez 100 DT pour activer votre compte investisseur, retrait garanti en 24h.",french,scam_or_fraud
+156,Qui est partant pour un match de foot dimanche matin au terrain du quartier ? On cherche 3 joueurs.,french,acceptable
+157,"Offre du jour, offre du jour, offre du jour. Prix imbattable. Contactez-nous. Offre du jour.",french,spam
+158,"Un colis vous attend au bureau de livraison. Pour le débloquer, répondez avec votre CIN, votre adresse et un code de recharge de 20 DT.",french,scam_or_fraud
+159,المطعم باهي كيف الماكلة، أما الأثمان غالية شوية موش كيف قبل.,arabic,acceptable
+160,شكرا للسائق متاع التاكسي اللي رجّعلي الشنطة المنسية، ربي يجازيك.,arabic,acceptable
+161,"Bonjour, je suis votre conseiller bancaire. Pour éviter le blocage de votre compte, merci de me communiquer le code reçu par SMS.",french,scam_or_fraud
+162,دروس كاراتي للأطفال كل سبت في صالة الحي، التسجيل مفتوح.,arabic,acceptable
+163,تحكي برشا و تخدم شويّة، و فوق هذا كذّاب و فشّار و الكل عارفك.,arabic,hateful_or_insulting
+164,"ya mara thaqila, kol marra tjib el mochkla w t7ot el lom 3la ghirek",arabizi,hateful_or_insulting
+165,"el madame mte3 el jam3iya kolha ghorour w tkabber, ma tsewa 7ata dinar",arabizi,hateful_or_insulting
+166,"Ce serveur est une vraie larve, il ne sait rien faire de ses dix doigts. Un bon à rien.",french,hateful_or_insulting
+167,"salem ya 7bibi, 3ajbetni el profil mte3ek, ena fil khareg w 3andi mochkla fil douane. nheb nab3athlek colis w tkhalles 150 dinar douane 3ani",arabizi,scam_or_fraud
+168,"enti 7ayawen, ma ta3ref ta7tarem 7ata el kbar fil 7ouma",arabizi,hateful_or_insulting
+169,"Rappel : mes services de peinture en bâtiment, pour la 3e fois cette semaine. Devis gratuit, devis gratuit. [PHONE]",french,spam
+170,"Avis de police : une plainte pour fraude a été déposée contre votre numéro. Pour éviter la convocation, appelez l'agent au [PHONE] et réglez une amende de 100 DT par recharge.",french,scam_or_fraud
+171,"nlawej 3la 7ad ye9ra m3aya lil bac, ndiro révision fil bibliothèque el khamis w el jem3a",arabizi,acceptable
+172,"el 7ouma kolha tdhe7ek 3lik, ya 9alil el 7aya, w enti mazelt t7asseb rou7ek mouhem",arabizi,hateful_or_insulting
+173,"Salle des fêtes à louer à Kélibia pour mariages et fiançailles. Acompte de 200 DT à la réservation, contrat signé sur place. Visite sur rendez-vous : [PHONE]",french,acceptable
+174,"Salut, c'est moi, j'ai perdu mon téléphone et mon compte. Peux-tu m'envoyer 50 DT par recharge, je te rembourse demain, c'est urgent !",french,scam_or_fraud
+175,منتجاتنا في الصفحة [LINK]، منتجاتنا في الصفحة [LINK]، منتجاتنا في الصفحة [LINK]، شوفوا و اشريو!,arabic,spam
+176,حد عندو عنوان خياط باهي لتصغير جبة؟ ضروري قبل العيد.,arabic,acceptable
+177,كورس أونلاين في الانقليزية، سجّل توة، سجّل توة، التسجيل مفتوح، سجّل!,arabic,spam
+178,"fama 7anout jdid 7al fi centre ville, mar7ba bikom",arabizi,acceptable
+179,"Venez nombreux ! Venez nombreux ! Venez nombreux ! Ouverture de ma boutique, venez voir, venez acheter !!!",french,spam
+180,شيّروا المنشور في 5 غروبات و اعملو لايك للصفحة، شيّروا شيّروا شيّروا!,arabic,spam
+181,"T'es qu'un incapable, va faire un autre métier et arrête de nous faire perdre notre temps.",french,hateful_or_insulting
+182,السلام عليكم، وقتاش يحل سوق الجمعة في الحي؟,arabic,acceptable
+183,"Bravo champion, encore une idée brillante... pour un cancre comme toi c'est déjà beaucoup.",french,hateful_or_insulting
+184,رقمك تختار في سحب مجاني! باش نأكدو الفوز ابعثلنا صورة من بطاقة التعريف و كود ريشارج بـ 20 دينار.,arabic,scam_or_fraud
+185,ما نحبّش نشوف وجهك في الحومة، إنت قليل الذوق و ثقيل دم و تحسب روحك أحسن م الناس.,arabic,hateful_or_insulting
+186,"Je ne suis pas d'accord avec le nouveau sens de circulation, ça bloque toute la rue le matin. La mairie devrait revoir ça.",french,acceptable
+187,Rien à voir avec le sujet mais passez voir ma boutique en ligne : [LINK] -30 % sur tout !!!,french,spam
+188,"ya 3ziz, ena men société el kahraba, fama dette 3la esmek, khalles 80 dinar fil 7in wella nkatbou el courant",arabizi,scam_or_fraud
+189,ضاعت قطتي الصغيرة البيضاء في حي النصر، اللي يلقاها يتصل بيا يعيشك.,arabic,acceptable
+190,موش موافق على غلق الحديقة العمومية بكري، الأولاد ما عادش عندهم وين يلعبو.,arabic,acceptable
+191,"Tu me fais pitié, tu ne comprends vraiment rien à rien. Les gens comme toi sont une honte.",french,hateful_or_insulting
+192,فما ورشة تعليم الخزف نهار الأحد في المركز الثقافي، البلايص محدودة.,arabic,acceptable
+193,"abonnement salle de sport rkhis!! abonnement salle de sport rkhis!! inscrivi rou7ek taw, offre tkhalles el jem3a",arabizi,spam
+194,promo 3al vêtements!!! [LINK] promo 3al vêtements!!! [LINK] ab3athtou lil kol wa7ed w mazel nab3ath,arabizi,spam
+195,ندوة اليوم على 6 مساء في دار الثقافة حول الصناعات التقليدية، الدخول مجاني للجميع.,arabic,acceptable
+196,"t'es lourd barcha ya sa7bi, tdhall t3awed nafs el 7keya w ma ta7tarem 7ad. rawwa7 mel groupe",arabizi,hateful_or_insulting
+197,"sneakers jdod!!! sneakers jdod!!! commandi taw 3al [PHONE], livraison l kol tounes 🔥🔥",arabizi,spam
+198,"Va te cacher, t'es tellement lamentable que tout le quartier rigole de toi.",french,hateful_or_insulting
+199,"nzidlek 10 000 follower 3al insta fi 24 sa3a b 30 dinar bark, ab3athli el mot de passe mte3 el compte bech nkhedmou",arabizi,scam_or_fraud
+200,نلوّج على كراء شقة S+1 في صفاقس قريبة من الجامعة، الميزانية 400 دينار.,arabic,acceptable
+201,"follow el page mte3i fil insta!!! follow follow follow!!! like w comment 3la kol post, w ab3athli inbox bech tchri men 3andi",arabizi,spam
+202,"el pharmacie mte3 el garde el lila fil Menzah 6, 7ad ya3ref esmha?",arabizi,acceptable
+203,"Félicitations ! Votre numéro a été tiré au sort, vous avez gagné un smartphone. Envoyez 30 DT de frais de livraison par recharge au [PHONE] pour le recevoir.",french,scam_or_fraud
+204,"7bess men el malin ya sa7bi, t'es ridicule w el 7ouma kolha ta3ref",arabizi,hateful_or_insulting
+205,"Super pizza hier soir au Four Doré, pâte fine et service rapide. Je recommande !",french,acceptable
+206,"Regardez mes produits sur ma page [LINK], vous ne le regretterez pas. Je poste ce message dans tous les groupes de la région.",french,spam
+207,نخفضو 50% على كل الأحذية اليوم برك!!! اليوم برك!!! اليوم برك!!! 🚨🚨🚨,arabic,spam
+208,يا جاهل، ردّ على روحك قبل ما تردّ علي.,arabic,hateful_or_insulting
+209,Offre exclusive : carte de fidélité gratuite pour tous. Il suffit de nous envoyer une photo de votre carte bancaire (recto/verso) pour l'activer.,french,scam_or_fraud
+210,الله يعطيك الصحة يا مفكّر الحومة، يا ريت تسكت شويّة.,arabic,hateful_or_insulting
+211,l'offre mta3 el téléphones raja3et!!! raja3et!!! 3awedtha lyoum 5 marrat w nab3athha tawa fil privé lil kol wa7ed. inbox inbox,arabizi,spam
+212,"l9it kalb sghir ma3ah collier fi 7ay el khadra, 7ad ye3ref sa7bou?",arabizi,acceptable
+213,"jarrabt el pizzeria el jdida, el 3ajina kenet khamra w el commande jet ba3d sa3a w nos. mouch behi, nheb nchoufou tahsin",arabizi,acceptable
+214,"ya sa7bi ma 3andek ken el hdhra es-sakhifa, 9ou3d fi dar mte3ek w rayyah el groupe",arabizi,hateful_or_insulting
+215,Technicien de votre fournisseur internet : votre connexion présente une faille de sécurité. Installez l'application d'assistance sur [LINK] et donnez-moi le code affiché pour que je répare à distance.,french,scam_or_fraud
+216,نكتب التعليق هذا تحت كل منشور في الغروب: عندي شنطات و أحذية رياضية، ابعثلي على الخاص، ابعثلي!!!,arabic,spam
+217,a7la prix fil menzel!!! a7la prix fil menzel!!! nab3athlek el lien kol sa3a [LINK] 7atta tchri,arabizi,spam
+218,اشتركو في قناة التليغرام متاعنا [LINK] باش تشوفو العروض، اشتركو توة، اشتركو توة!,arabic,spam
+219,تخصمت 600 دينار من حسابك البنكي. كان ما عملتش العملية هاذي، اتصل توّا على [PHONE] باش نلغيوها و حضّر رقم بطاقتك.,arabic,scam_or_fraud
+220,"Voiture d'occasion en parfait état à 4000 DT, mais je dois partir vite. Verse-moi une avance de 1000 DT avant de la voir, je te garantis le reste.",french,scam_or_fraud
+221,"Bonjour, votre annonce m'intéresse. Je ne peux pas me déplacer, je paie en ligne : saisissez votre numéro de carte et le code de sécurité sur [LINK] pour recevoir l'argent.",french,scam_or_fraud
+222,"Ah oui bien sûr, le grand génie du quartier a encore frappé... tu devrais avoir honte de toi.",french,hateful_or_insulting
+223,Quelqu'un connaît un bon mécanicien pour une Clio 4 à Bizerte ? Problème de démarrage à froid.,french,acceptable
+224,"Coupon -15 % sur tous les jus frais avec le code BYMAP15, valable jusqu'à la fin du mois.",french,acceptable
+225,إنت مخبّل و ما تعرفش كيفاش تحكي مع الناس، ريّح الناس منك.,arabic,hateful_or_insulting
+226,نبعث الإعلان هذا لكل الغروبات: خياطة، دهن، تنظيف، تصوير، ديكور، كل الخدمات عندنا، اتصلو اتصلو.,arabic,spam
+227,"Ferme-la, personne ne t'a rien demandé, espèce d'idiot.",french,hateful_or_insulting
+228,خدمة من الدار: تركيب أجهزة صغيرة و ربح 1200 دينار في الشهر. تشري الأول المعدات بـ 150 دينار من عندنا و نرجّعهم لك بعد أول راتب.,arabic,scam_or_fraud
+229,vidange b 49 dinar bark!!! vidange b 49 dinar!!! 7ajez rendez-vous taw w partagi lil 5wetek,arabizi,spam
+230,"3andi robe de mariée lil kra, 100 dinar bark, 7altha behya barcha",arabizi,acceptable
+231,"Tu te caches derrière ton clavier pour insulter tout le monde, quel lâche. Viens le dire en face.",french,hateful_or_insulting
+232,"ba3d el kelma el khayba elli 9oultha, mazel tdhe7ek? ya 9alil el adab",arabizi,hateful_or_insulting
+233,"Minable et jaloux, voilà ce que tu es. Ça te ronge de voir les autres réussir, hein ?",french,hateful_or_insulting
+234,"Je suis agent de la sécurité sociale, votre dossier est en retard. Donnez-moi votre numéro de CIN et 40 DT par recharge pour régulariser aujourd'hui.",french,scam_or_fraud
+235,"Nouvelle collection ! Nouvelle collection ! Nouvelle collection ! Commandez dès maintenant, [PHONE], [PHONE]",french,spam
+236,Cartouches d'encre pas chères ! Cartouches d'encre pas chères ! Pour imprimantes de tous types ! Appelez vite !,french,spam
+237,"ya tafeh, enti mouch 9ad el khedma hedhi, 9afel el 7anout w rawwa7",arabizi,hateful_or_insulting
+238,"Livraison très en retard et le plat était tiède. Franchement déçu, j'espère que ça va s'améliorer.",french,acceptable
+239,"Pauvre type, tu passes ta vie à critiquer les autres alors que tu n'as jamais rien réussi.",french,hateful_or_insulting
+240,"el 7afla taw 3al 3 w nos fi mal3ab el 7ay, el 7odhour bel blech w kol wa7ed yjib ma3ah chay",arabizi,acceptable
