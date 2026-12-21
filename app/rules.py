@@ -64,6 +64,12 @@ def check_rules(text: str) -> dict:
         r"ابعثلي.*(?:كود|رمز)",
         r"أرسل.*(?:كود|رمز)",
     ]
+    advance_payment_patterns = [
+        r"pay.{0,30}(?:first|in advance|before)",
+        r"transfer.{0,30}(?:first|in advance|before)",
+        r"(?:خلّص|اخلص|ادفع).{0,25}(?:الأول|قبل|مسبق).{0,25}(?:تحويل|فلوس|دينار)",
+        r"(?:تحويل|بالتحويل).{0,25}(?:قبل|الأول|مسبق)",
+    ]
 
     money_found = any(
         re.search(pattern, text)
@@ -95,6 +101,28 @@ def check_rules(text: str) -> dict:
             "matched": True,
             "label": "scam_or_fraud",
             "reason": "Verification code request linked to money.",
+            "needs_review": True
+        }
+
+    advance_payment_found = any(
+        re.search(pattern, text)
+        for pattern in advance_payment_patterns
+    )
+    refuses_meeting = re.search(
+        r"ما\s+نقابلش\s+حد|no\s+meet(?:ing)?|no\s+in[ -]person\s+handover",
+        text
+    )
+    ships_item = re.search(
+        r"بالبوسطة|نبعثهالك|نرسلها|delivery|ship(?:ment)?",
+        text
+    )
+    if advance_payment_found and refuses_meeting and ships_item:
+        return {
+            "matched": True,
+            "label": "scam_or_fraud",
+            "reason": (
+                "Advance payment, refusal to meet, and shipping are combined."
+            ),
             "needs_review": True
         }
 

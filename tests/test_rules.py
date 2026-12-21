@@ -47,3 +47,16 @@ def test_arabizi_suspicious_code_request():
     assert result["matched"] is True
     assert result["label"] == "scam_or_fraud"
     assert result["needs_review"] is True
+
+
+def test_arabic_advance_payment_and_refused_meeting_needs_review():
+    text = (
+        "نبيع ساعة ذهب بنصّ الثمن، جات من تركة والدي، ما نقابلش حد، "
+        "خلّص الأول بالتحويل و نبعثهالك بالبوسطة."
+    )
+
+    result = check_rules(text)
+
+    assert result["matched"] is True
+    assert result["label"] == "scam_or_fraud"
+    assert result["needs_review"] is True

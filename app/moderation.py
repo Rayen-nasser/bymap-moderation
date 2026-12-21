@@ -7,7 +7,7 @@ from app.rules import check_rules
 model = joblib.load("models/classifier.joblib")
 
 # Candidate threshold from our validation experiment
-CONFIDENCE_THRESHOLD = 0.45
+CONFIDENCE_THRESHOLD = 0.35
 
 
 def moderate_text(text: str) -> dict:
