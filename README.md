@@ -6,20 +6,38 @@ extracts image text and sends it through the same moderation function.
 
 ## What is included
 
-- `data/dataset.csv`: 240 synthetic, anonymized examples using the required
-  `id,text,format,label` schema. There are 60 examples per label and 80 per
-  writing format (20 in each label/format cell). No external corpus or user
-  data is used. See [the annotation guide](data/annotation_guide.md).
-- `app/rules.py`, `app/moderation.py`: suspicious-pattern rules, the existing
-  word/character TF-IDF + Logistic Regression pipeline, and a 0.35 confidence
-  threshold for human review.
-- `POST /moderate/text`: classify submitted text.
+- `data/dataset.csv`: 267 synthetic, anonymized examples using the required
+  `id,text,format,label` schema. The original 240-row benchmark has 60
+  examples per label and 80 per writing format (20 in each label/format
+  cell); 27 rows (IDs 241–267) were appended as training-only enrichment: 24
+  legitimate commercial acceptable examples plus 2 targeted Arabic
+  olive-oil acceptable offers and 1 repeated Arabic olive-oil promo labelled
+  spam. Totals are 86 acceptable, 60 hateful/insulting, 60 scam/fraud, 61
+  spam; formats are 91 Arabic, 88 French, 88 Arabizi. No external corpus or
+  user data is used. See [the annotation guide](data/annotation_guide.md).
+- `data/unseen_test.json`: 48 self-made probe examples (4 per
+  label × format cell) never used for training, validation, threshold
+  selection, or the held-out test split, scored by
+  `python -m evaluation.evaluate_unseen`.
+- `app/rules.py`, `app/moderation.py`, `app/script.py`: high-precision scam
+  rules, the word/character TF-IDF + Logistic Regression pipeline,
+  a transparent French/Arabic/Arabizi script detector, and a global
+  confidence threshold for human review (0.35 for every class), selected on
+  validation data only.
+- `POST /moderate/text`: classify submitted text. A rule match or a model
+  prediction below the review threshold is routed to human review; no rule
+  auto-blocks a user.
 - `POST /moderate/image`: accept a JPEG, PNG, or WebP multipart upload, run
   Tesseract OCR, then call the same `moderate_text` cascade.
 - `visual/synthetic_samples/`: ten generated, reference-labelled OCR images
   covering French, Arabizi, Arabic, edge-positioned text, and small text.
-- `evaluation/results/`: reproducible model and OCR metrics, including
-  predictions and representative errors.
+- `visual/duplicate_detection.py` and `visual/evaluate_duplicates.py`: a second
+  visual option that flags reused images with multi-scale perceptual hashing,
+  evaluated on cropped, resized, and recompressed variants of five originals.
+- `evaluation/results/`: reproducible model, unseen-probe, OCR,
+  duplicate-detection, and latency metrics, including predictions and
+  representative errors.
+- `Dockerfile`: Python 3.10 image with Tesseract and its French/Arabic data.
 
 ## Requirements and installation
 
@@ -48,17 +66,33 @@ stratified train/validation/test splits (seed 42):
 python -m evaluation.evaluate_models
 ```
 
-This writes `evaluation/results/model_evaluation.json`. The threshold is chosen
-using validation data only: maximize automatic coverage while keeping observed
-validation automatic error at or below 10%. The final test set is not used for
-threshold or model selection.
+This writes `evaluation/results/model_evaluation.json`. The original 240 rows
+keep a fixed stratified split (144 train, 48 validation, 48 test); the 27
+training-only enrichment rows are added to the training partition (171 train),
+so the held-out benchmark is unchanged. Thresholds are chosen using validation
+data only: maximize automatic coverage while keeping observed validation
+automatic error at or below 10%. For the selected word+character model, three
+schemes were compared on validation: one global threshold (0.35, 38/48
+automatic, 3 errors, selected), thresholds per predicted class
+(0.30–1.00, 32/48 automatic, 1 error), and thresholds per detected writing
+format (0.30–0.40, 37/48 automatic, 3 errors). The final test set is not used
+for threshold or model selection. The script detector in `app/script.py` is
+evaluated in the same run (267/267 correct on the dataset).
 
-Train the retained word+character model on train+validation data, leaving the
+Train the selected word+character model on train+validation data, leaving the
 test split unused:
 
 ```bash
 python -m evaluation.train
 ```
+
+Score the 48-example unseen probe with the saved model and cascade:
+
+```bash
+python -m evaluation.evaluate_unseen
+```
+
+This writes `evaluation/results/unseen_evaluation.json`.
 
 Recreate the ten synthetic images and their reference manifest, then compare
 the raw Tesseract PSM-6 baseline with preprocessing/segmentation attempts:
@@ -73,10 +107,38 @@ WER are averaged per image after Unicode NFC normalization and whitespace
 normalization. A text detection counts as successful when OCR returns any
 non-empty text; this does not imply that the text is correct.
 
+Rebuild the duplicate-detection variants and score perceptual hashing:
+
+```bash
+python -m visual.evaluate_duplicates
+```
+
+This writes `evaluation/results/duplicate_evaluation.json`. The threshold is
+the most permissive Hamming distance with no false merge on the self-made
+negatives; it is currently 6 of 64 bits, and the module constant
+`DUPLICATE_DISTANCE_THRESHOLD` must match it (a test enforces this).
+
+Measure latency and write `evaluation/results/latency.json`:
+
+```bash
+python -m evaluation.measure_latency
+```
+
 ## Run the API
 
 ```bash
 uvicorn app.main:app --reload
+```
+
+The global 0.35 threshold above is used by default. Setting
+`MODERATION_CONFIDENCE_THRESHOLD` overrides it with one value for every class
+without retraining (see `.env.example`).
+
+With Docker:
+
+```bash
+docker build -t bymap-moderation .
+docker run -p 8000:8000 bymap-moderation
 ```
 
 Text request:
@@ -107,23 +169,60 @@ automatically blocks a user.
 python -m pytest -q
 ```
 
-Tests cover rule and model behavior, threshold-based review, OCR preprocessing,
-the image endpoint's validation/error paths, and an end-to-end OCR-to-moderation
-request. The end-to-end OCR test requires Tesseract and its French language
-data.
+Tests cover the expanded rule families and benign look-alikes, threshold
+routing, writing-format detection, OCR preprocessing, the image
+endpoint's validation/error paths, an end-to-end OCR-to-moderation request,
+and perceptual-hash duplicate detection. A test also checks that the service
+thresholds match `evaluation/results/model_evaluation.json`. The end-to-end
+OCR test requires Tesseract and its French language data. `pytest.ini`
+restricts collection to `tests/`, so the manual demo scripts at the repository
+root are not collected.
 
 ## Results and limitations
 
-On the fixed 48-example test split, the retained model has macro F1 0.8513 and
-accuracy 0.8542. French acceptable-content false positives are high (3/4 in
-this small test slice); this is not production-ready. At the validation-chosen
-0.35 threshold, 36/48 test items were automatic and one automatic error was
-observed; the other 12 require review.
+On the fixed 48-example test split, the selected word+character model has
+macro F1 0.8971 and accuracy 0.8958; acceptable recall is 0.9167 and the
+format-specific acceptable false-positive rates are French 1/4 (25%), Arabic
+0/4, and Arabizi 0/4. With the validation-chosen global 0.35 threshold, 37/48
+test items were automatic with 2 automatic errors (5.4%) and the other 11
+require review. Rules flagged 47/60 scam examples in the dataset and none of
+the other 207 labelled examples; rule matches always go to human review.
+
+The reported Arabic olive-oil offer `عرض اليوم / تخفيضات على زيت الزيتون` is
+now predicted `acceptable` with confidence 0.50 (model decision, no review
+needed). The earlier Arabizi olive-oil text
+`salem, 3andi promo / zit zitoun beldi / livraison disponible` also remains
+`acceptable` (confidence 0.37).
+
+On the 48-example self-made unseen probe, the raw model scores macro F1 0.9791
+(47/48; one spam post is predicted `scam_or_fraud`). The full cascade makes 46
+automatic decisions with 1 error (a rule maps that spam post to
+`scam_or_fraud`) and routes 2 items to review. This probe was authored by the
+same author and is not independent human ground truth, so it is only a sanity
+check, not evidence of production accuracy.
+
+The global threshold comes from only 48 validation items, so its margin over
+the other threshold schemes is not statistically meaningful; the test split
+and unseen probe were not used for model or threshold selection. The script
+detector is a simple heuristic: on the dataset it is 267/267 correct, but
+unseen text (for example mixed scripts or Latin brands containing digits) can
+be misclassified. The synthetic dataset and the appended examples remain
+small and templated. See the report for the full comparison.
 
 On ten simple synthetic OCR images, Arabic line recovery reduced mean CER from
 11.22% to 3.95% and WER from 10.42% to 3.75%; detection remained 100%. For the
 two Arabic samples, mean CER fell from 56.10% to 19.74%. One Arabic offer still
 lost its first line, so OCR is not yet reliable for Arabic/Derja. These results
-are a small smoke-test, not evidence of production accuracy. See the
+are a small smoke-test, not evidence of production accuracy.
+
+For reused-image detection, 30/30 cropped, resized, or recompressed variants
+of five posters matched their originals at a 6/64-bit threshold, while 0/490
+distinct-image pairs were merged (closest distinct pair: 7 bits). The one-bit
+separation margin on this small self-made set means the hash is a review
+signal, not proof of abuse.
+
+Text moderation takes about 7.4 ms p95 in-process (13.1 ms p95 through the
+API), while OCR takes about 6.0–6.3 s per image on a single CPU; image
+moderation should be queued asynchronously in production. See the
 [evaluation report](report/selection-test-report.md) for per-image results,
 errors, and limitations.
