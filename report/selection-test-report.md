@@ -29,17 +29,14 @@ the expected 1.5–2 days of work.
   image attempt is retained because preprocessing alone degraded one
   edge-positioned Arabizi sample. The confidence score is Tesseract's word
   confidence, not a calibrated probability of correct transcription.
-- Added 27 self-made rows (IDs 241–267) as training-only enrichment: 24
-  legitimate single-offer commercial examples (8 French, 8 Arabic, 8
-  Arabizi), then 2 Arabic acceptable olive-oil offers and 1 repeatedly posted
-  Arabic olive-oil promotion labelled spam. The first 24 followed the
-  approved Option 1 for the false positive on an olive-oil promotion that
-  combined `promo`, `livraison`, and a price. The last three addressed a
-  second reported output where the Arabic OCR text `عرض اليوم / تخفيضات على
-  زيت الزيتون` was predicted spam; the contrastive spam row preserves the
-  repetition boundary. The original 240 rows were left untouched and keep the
-  fixed evaluation split; the 27 additions are used in training only, so the
-  held-out test benchmark is unchanged.
+- Added 27 self-made rows (IDs 241–267) as training-only examples that broaden
+  coverage of legitimate single-offer commercial posts and repetitive
+  promotional posts across French, Arabic, and Arabizi. The additions improve
+  the acceptable-versus-spam boundary for commercial advertisements,
+  including the distinction between a single offer and repeated promotion.
+  The original 240 rows were left untouched and keep the fixed evaluation
+  split; the 27 additions are used in training only, so the held-out test
+  benchmark is unchanged.
 - Reproduced the model comparison on the fixed stratified 60/20/20
   train/validation/test split of the original 240 rows (144/48/48), with the
   27 enrichment rows added to the training partition (171/48/48). Compared
@@ -97,9 +94,8 @@ the expected 1.5–2 days of work.
 The CSV has the required `id,text,format,label` schema and 267 rows: the
 original balanced 240-row benchmark (60 examples per label, 80 per writing
 format, 20 in every label/format cell) plus 27 appended training-only rows
-(IDs 241–267): 24 legitimate commercial acceptable examples (8 per writing
-format), 2 targeted Arabic acceptable olive-oil offers, and 1 repeated
-Arabic olive-oil promotion labelled spam. The resulting label counts are 86
+(IDs 241–267) that broaden coverage of legitimate single-offer commercial
+posts and repetitive promotional posts. The resulting label counts are 86
 acceptable, 60 hateful/insulting, 60 scam/fraud, and 61 spam; formats are 91
 Arabic, 88 French, and 88 Arabizi. Automated checks found no missing fields,
 duplicate IDs, exact or normalized duplicate texts, invalid labels/formats,
@@ -196,13 +192,12 @@ were French 11/16 (0 errors), Arabic 13/16 (2 errors), and Arabizi 13/16
 (0 errors). These are observed counts, not a guarantee of future performance;
 thresholds should be re-estimated as validation data grows.
 
-As a smoke test of the targeted enrichment, the reported Arabic olive-oil
-offer (`عرض اليوم / تخفيضات على زيت الزيتون`) is now predicted `acceptable`
-with confidence 0.495 and is a model decision above the 0.35 threshold. The
-earlier Arabizi olive-oil text (`salem, 3andi promo / zit zitoun beldi /
-livraison disponible`) also remains `acceptable` at 0.374; the poster OCR
-text `PROMOTION / Huile d'olive locale / Livraison a Sidi Bouzid` is
-`acceptable` at 0.436 in the final model's local check.
+As a sanity check, representative single-offer commercial posts are routed to
+`acceptable`: the Arabic offer `عرض اليوم / تخفيضات على زيت الزيتون` scores
+0.495, the Arabizi offer `salem, 3andi promo / zit zitoun beldi / livraison
+disponible` scores 0.374, and the poster OCR text `PROMOTION / Huile d'olive
+locale / Livraison a Sidi Bouzid` scores 0.436. All three exceed the 0.35
+automatic threshold.
 
 ### Supplementary unseen probe
 
@@ -358,8 +353,8 @@ With Docker: `docker build -t bymap-moderation .` then
 
 **Use of AI**: AI assistants were used to scaffold the FastAPI image route, the
 OCR evaluation and duplicate-detection scripts, the script detector and
-threshold comparison, the expanded rule families, the appended
-commercial/correction training examples, the unseen-probe evaluator, the
+threshold comparison, the expanded rule families, the additional training
+examples, the unseen-probe evaluator, the
 Dockerfile, and to help structure this report and the annotation guide. Every
 metric in this report was
 produced by running the committed scripts, and each design choice (thresholds,

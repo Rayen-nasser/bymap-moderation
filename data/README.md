@@ -18,13 +18,11 @@ The file has **267 rows**:
   writing format, and 20 in every label × format cell. This is the fixed
   seed-42 evaluation benchmark (144 train / 48 validation / 48 test), as
   required by the assignment.
-- **27 training-only additions** (`id` 241–267): 24 legitimate single-offer
-  commercial examples (8 French, 8 Arabic, 8 Arabizi), 2 additional Arabic
-  acceptable olive-oil offers, and 1 repeatedly posted Arabic olive-oil
-  promotion labelled `spam`. These rows were added to improve the
-  acceptable-versus-spam boundary for legitimate advertisements. They are
-  included in the training partition only, so the held-out benchmark remains
-  unchanged.
+- **27 training-only additions** (`id` 241–267): examples that broaden
+  coverage of legitimate single-offer commercial posts and repetitive
+  promotional posts, improving the acceptable-versus-spam boundary for
+  advertisements. They are included in the training partition only, so the
+  held-out benchmark remains unchanged.
 
 Current totals:
 

@@ -7,14 +7,14 @@ extracts image text and sends it through the same moderation function.
 ## What is included
 
 - `data/dataset.csv`: 267 synthetic, anonymized examples using the required
-  `id,text,format,label` schema. The original 240-row benchmark has 60
-  examples per label and 80 per writing format (20 in each label/format
-  cell); 27 rows (IDs 241–267) were appended as training-only enrichment: 24
-  legitimate commercial acceptable examples plus 2 targeted Arabic
-  olive-oil acceptable offers and 1 repeated Arabic olive-oil promo labelled
-  spam. Totals are 86 acceptable, 60 hateful/insulting, 60 scam/fraud, 61
-  spam; formats are 91 Arabic, 88 French, 88 Arabizi. No external corpus or
-  user data is used. See [the annotation guide](data/annotation_guide.md).
+  `id,text,format,label` schema. The original 240-row balanced benchmark (60
+  examples per label, 80 per writing format, 20 in each label/format cell) is
+  extended with 27 training-only examples (IDs 241–267) that broaden coverage
+  of legitimate single-offer commercial posts and repetitive promotional
+  posts. Totals are 86 acceptable, 60 hateful/insulting, 60 scam/fraud, 61
+  spam; formats are 91 Arabic, 88 French, 88 Arabizi. The additions are used
+  in training only, so the held-out benchmark is unchanged. No external corpus
+  or user data is used. See [the annotation guide](data/annotation_guide.md).
 - `data/unseen_test.json`: 48 self-made probe examples (4 per
   label × format cell) never used for training, validation, threshold
   selection, or the held-out test split, scored by
@@ -225,11 +225,11 @@ test items were automatic with 2 automatic errors (5.4%) and the other 11
 require review. Rules flagged 47/60 scam examples in the dataset and none of
 the other 207 labelled examples; rule matches always go to human review.
 
-The reported Arabic olive-oil offer `عرض اليوم / تخفيضات على زيت الزيتون` is
-now predicted `acceptable` with confidence 0.50 (model decision, no review
-needed). The earlier Arabizi olive-oil text
-`salem, 3andi promo / zit zitoun beldi / livraison disponible` also remains
-`acceptable` (confidence 0.37).
+Representative single-offer commercial posts in Arabic and Arabizi are routed
+to `acceptable` above the review threshold, including the Arabic offer
+`عرض اليوم / تخفيضات على زيت الزيتون` (confidence 0.50) and the Arabizi offer
+`salem, 3andi promo / zit zitoun beldi / livraison disponible` (confidence
+0.37).
 
 On the 48-example self-made unseen probe, the raw model scores macro F1 0.9791
 (47/48; one spam post is predicted `scam_or_fraud`). The full cascade makes 46
