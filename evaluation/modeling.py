@@ -50,24 +50,39 @@ def build_model(variant):
     ])
 
 
-def choose_confidence_threshold(y_true, predictions, confidence):
-    errors = predictions != y_true
+def threshold_rows(y_true, predictions, confidence):
+    """Validation curve for one group: coverage vs observed error rate."""
+
+    y_true = list(y_true)
+    predictions = list(predictions)
+    confidence = list(confidence)
+    errors = [true != pred for true, pred in zip(y_true, predictions)]
     rows = []
 
     for threshold in CONFIDENCE_THRESHOLDS:
-        automatic = confidence >= threshold
-        automatic_count = int(automatic.sum())
-        automatic_errors = int((errors & automatic).sum())
-        error_rate = (
-            automatic_errors / automatic_count if automatic_count else 0.0
-        )
+        automatic_count = 0
+        automatic_errors = 0
+        for is_error, score in zip(errors, confidence):
+            if score >= threshold:
+                automatic_count += 1
+                automatic_errors += int(is_error)
         rows.append({
             "threshold": threshold,
             "automatic_count": automatic_count,
             "review_count": len(y_true) - automatic_count,
             "automatic_errors": automatic_errors,
-            "automatic_error_rate": error_rate
+            "automatic_error_rate": (
+                automatic_errors / automatic_count
+                if automatic_count
+                else 0.0
+            )
         })
+
+    return rows
+
+
+def select_threshold(rows):
+    """Most automatic coverage with validation error at or below the cap."""
 
     acceptable = [
         row for row in rows
@@ -75,10 +90,79 @@ def choose_confidence_threshold(y_true, predictions, confidence):
         and row["automatic_error_rate"] <= MAX_VALIDATION_AUTO_ERROR_RATE
     ]
     if not acceptable:
-        return 1.0, rows
-
-    selected = max(
+        return 1.0
+    return max(
         acceptable,
         key=lambda row: (row["automatic_count"], row["threshold"])
-    )
-    return selected["threshold"], rows
+    )["threshold"]
+
+
+def choose_confidence_threshold(y_true, predictions, confidence):
+    """Single global threshold shared by every prediction."""
+
+    rows = threshold_rows(y_true, predictions, confidence)
+    return select_threshold(rows), rows
+
+
+def choose_class_thresholds(y_true, predictions, confidence):
+    """One threshold per predicted label (applied to that prediction)."""
+
+    y_true = list(y_true)
+    predictions = list(predictions)
+    confidence = list(confidence)
+    thresholds = {}
+    curves = {}
+
+    for label in LABELS:
+        indices = [
+            index for index, predicted in enumerate(predictions)
+            if predicted == label
+        ]
+        if not indices:
+            thresholds[label] = 1.0
+            curves[label] = []
+            continue
+        rows = threshold_rows(
+            [y_true[index] for index in indices],
+            [predictions[index] for index in indices],
+            [confidence[index] for index in indices]
+        )
+        curves[label] = rows
+        thresholds[label] = select_threshold(rows)
+
+    return thresholds, curves
+
+
+def choose_script_thresholds(
+    y_true,
+    predictions,
+    confidence,
+    detected_scripts
+):
+    """One threshold per detected writing format."""
+
+    y_true = list(y_true)
+    predictions = list(predictions)
+    confidence = list(confidence)
+    detected_scripts = list(detected_scripts)
+    thresholds = {}
+    curves = {}
+
+    for script in FORMATS:
+        indices = [
+            index for index, detected in enumerate(detected_scripts)
+            if detected == script
+        ]
+        if not indices:
+            thresholds[script] = 1.0
+            curves[script] = []
+            continue
+        rows = threshold_rows(
+            [y_true[index] for index in indices],
+            [predictions[index] for index in indices],
+            [confidence[index] for index in indices]
+        )
+        curves[script] = rows
+        thresholds[script] = select_threshold(rows)
+
+    return thresholds, curves

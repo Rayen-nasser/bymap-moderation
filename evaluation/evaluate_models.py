@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 from sklearn.metrics import (
     classification_report,
@@ -10,25 +11,38 @@ from sklearn.metrics import (
 from sklearn.model_selection import train_test_split
 from sklearn.model_selection import StratifiedKFold
 
+from app.script import detect_writing_format
 from evaluation.modeling import (
     FORMATS,
     LABELS,
     MAX_VALIDATION_AUTO_ERROR_RATE,
     RANDOM_SEED,
     build_model,
-    choose_confidence_threshold
+    choose_class_thresholds,
+    choose_confidence_threshold,
+    choose_script_thresholds
 )
 
 
 DATA_PATH = Path("data/dataset.csv")
 OUTPUT_PATH = Path("evaluation/results/model_evaluation.json")
 VARIANTS = ["word_only", "word_char", "word_char_wb"]
+THRESHOLD_SCHEMES = ["global", "class", "script"]
+
+# The original 240 rows keep the fixed seed-42 validation/test split. Rows added
+# later (IDs above 240) are legitimate commercial examples added to training
+# only, so the held-out evaluation benchmark stays unchanged.
+ORIGINAL_DATASET_ROWS = 240
 
 
 def make_splits(data):
-    groups = data["label"].astype(str) + "__" + data["format"].astype(str)
+    original = data[data["id"] <= ORIGINAL_DATASET_ROWS]
+    added_training = data[data["id"] > ORIGINAL_DATASET_ROWS]
+    groups = (
+        original["label"].astype(str) + "__" + original["format"].astype(str)
+    )
     train_validation, test = train_test_split(
-        data,
+        original,
         test_size=0.20,
         random_state=RANDOM_SEED,
         stratify=groups
@@ -44,10 +58,14 @@ def make_splits(data):
         random_state=RANDOM_SEED + 1,
         stratify=validation_groups
     )
+    train = pd.concat([train, added_training], ignore_index=True)
     return train, validation, test
 
 
 def metrics_for(y_true, predictions, writing_formats):
+    y_true = np.asarray(y_true)
+    predictions = np.asarray(predictions)
+    writing_formats = np.asarray(writing_formats)
     report = classification_report(
         y_true,
         predictions,
@@ -131,20 +149,151 @@ def out_of_fold_errors(data, variant):
     return sorted(errors, key=lambda error: error["id"])
 
 
+def automatic_mask(predictions, confidence, detected_scripts, scheme, thresholds):
+    """Boolean mask of decisions taken automatically under a scheme."""
+
+    mask = []
+    for prediction, score, script in zip(
+        predictions, confidence, detected_scripts
+    ):
+        if scheme == "global":
+            threshold = thresholds
+        elif scheme == "class":
+            threshold = thresholds[prediction]
+        else:
+            threshold = thresholds[script]
+        mask.append(bool(score >= threshold))
+    return mask
+
+
+def cascade_summary(y_true, predictions, mask):
+    automatic_count = sum(mask)
+    automatic_errors = sum(
+        1
+        for true, predicted, automatic in zip(y_true, predictions, mask)
+        if automatic and true != predicted
+    )
+    return {
+        "automatic_count": automatic_count,
+        "review_count": len(mask) - automatic_count,
+        "automatic_errors": automatic_errors,
+        "automatic_error_rate": (
+            automatic_errors / automatic_count if automatic_count else 0.0
+        )
+    }
+
+
+def select_scheme(y_true, predictions, confidence, detected_scripts):
+    """Compare global, class, and script thresholds on validation only."""
+
+    global_threshold, global_rows = choose_confidence_threshold(
+        y_true, predictions, confidence
+    )
+    class_thresholds, class_curves = choose_class_thresholds(
+        y_true, predictions, confidence
+    )
+    script_thresholds, script_curves = choose_script_thresholds(
+        y_true, predictions, confidence, detected_scripts
+    )
+
+    schemes = {
+        "global": {
+            "thresholds": {"all": global_threshold},
+            "curves": {"all": global_rows}
+        },
+        "class": {
+            "thresholds": class_thresholds,
+            "curves": class_curves
+        },
+        "script": {
+            "thresholds": script_thresholds,
+            "curves": script_curves
+        }
+    }
+    for scheme, thresholds in (
+        ("global", global_threshold),
+        ("class", class_thresholds),
+        ("script", script_thresholds)
+    ):
+        mask = automatic_mask(
+            predictions, confidence, detected_scripts, scheme, thresholds
+        )
+        schemes[scheme]["validation"] = cascade_summary(
+            y_true, predictions, mask
+        )
+
+    eligible = [
+        scheme for scheme in THRESHOLD_SCHEMES
+        if schemes[scheme]["validation"]["automatic_count"] > 0
+        and schemes[scheme]["validation"]["automatic_error_rate"]
+        <= MAX_VALIDATION_AUTO_ERROR_RATE
+    ]
+    if not eligible:
+        selected = "global"
+        schemes["global"]["thresholds"] = {"all": 1.0}
+        schemes["global"]["validation"] = cascade_summary(
+            y_true, predictions, [False] * len(predictions)
+        )
+    else:
+        selected = max(
+            eligible,
+            key=lambda scheme: (
+                schemes[scheme]["validation"]["automatic_count"],
+                -schemes[scheme]["validation"]["automatic_errors"],
+                -THRESHOLD_SCHEMES.index(scheme)
+            )
+        )
+
+    return selected, schemes
+
+
 def main():
     data = pd.read_csv(DATA_PATH)
     train, validation, test = make_splits(data)
+    dataset_scripts = [detect_writing_format(text) for text in data["text"]]
+    confusion = confusion_matrix(
+        data["format"], dataset_scripts, labels=FORMATS
+    )
     results = {
         "seed": RANDOM_SEED,
         "split_sizes": {
             "train": len(train),
             "validation": len(validation),
-            "test": len(test)
+            "test": len(test),
+            "training_only_additions": int(
+                (data["id"] > ORIGINAL_DATASET_ROWS).sum()
+            )
+        },
+        "script_detection": {
+            "method": "app.script.detect_writing_format",
+            "examples": len(data),
+            "correct": int(
+                sum(
+                    predicted == actual
+                    for predicted, actual in zip(
+                        dataset_scripts, data["format"]
+                    )
+                )
+            ),
+            "accuracy": float(
+                sum(
+                    predicted == actual
+                    for predicted, actual in zip(
+                        dataset_scripts, data["format"]
+                    )
+                ) / len(data)
+            ),
+            "labels": FORMATS,
+            "confusion_matrix": confusion.tolist()
         },
         "threshold_selection": {
             "criterion": (
-                "Maximize validation automatic coverage while keeping "
-                "automatic error rate at or below 10%."
+                "Select thresholds on validation only to maximize automatic "
+                "coverage with observed automatic error at or below 10%. "
+                "Compare one global threshold, thresholds per predicted "
+                "class, and thresholds per detected writing format; pick the "
+                "scheme with the most automatic decisions, then fewest "
+                "errors, then the simpler scheme."
             ),
             "maximum_validation_auto_error_rate": (
                 MAX_VALIDATION_AUTO_ERROR_RATE
@@ -157,20 +306,26 @@ def main():
         "out_of_fold_errors": {}
     }
     test_formats = test["format"].to_numpy()
+    test_scripts = [detect_writing_format(text) for text in test["text"]]
     validation_labels = validation["label"].to_numpy()
+    validation_scripts = [
+        detect_writing_format(text) for text in validation["text"]
+    ]
     validation_metrics = {}
 
     for variant in VARIANTS:
         model = build_model(variant)
         model.fit(train["text"], train["label"])
-        validation_predictions = model.predict(validation["text"])
-        validation_confidence = model.predict_proba(
-            validation["text"]
-        ).max(axis=1)
-        threshold, threshold_rows = choose_confidence_threshold(
+        validation_predictions = list(model.predict(validation["text"]))
+        validation_confidence = [
+            float(value)
+            for value in model.predict_proba(validation["text"]).max(axis=1)
+        ]
+        selected_scheme, schemes = select_scheme(
             validation_labels,
             validation_predictions,
-            validation_confidence
+            validation_confidence,
+            validation_scripts
         )
         validation_metrics[variant] = (
             f1_score(
@@ -185,8 +340,12 @@ def main():
                     validation.loc[
                         validation["format"] == writing_format, "label"
                     ],
-                    validation_predictions[
-                        validation["format"].to_numpy() == writing_format
+                    [
+                        predicted
+                        for predicted, script in zip(
+                            validation_predictions, validation["format"]
+                        )
+                        if script == writing_format
                     ],
                     labels=LABELS,
                     average="macro",
@@ -200,8 +359,12 @@ def main():
                 validation.loc[
                     validation["format"] == writing_format, "label"
                 ],
-                validation_predictions[
-                    validation["format"].to_numpy() == writing_format
+                [
+                    predicted
+                    for predicted, script in zip(
+                        validation_predictions, validation["format"]
+                    )
+                    if script == writing_format
                 ],
                 labels=LABELS,
                 average="macro",
@@ -215,15 +378,19 @@ def main():
             "format_macro_f1": validation_by_format
         }
         results["threshold_selection"]["models"][variant] = {
-            "selected_threshold": threshold,
-            "validation_curve": threshold_rows
+            "selected_scheme": selected_scheme,
+            "selected_thresholds": schemes[selected_scheme]["thresholds"],
+            "schemes": schemes
         }
 
     # Select model variant using validation only: strongest weakest-format
     # macro F1 first, then overall macro F1 as a tie-breaker.
     selected_variant = max(
         VARIANTS,
-        key=lambda name: validation_metrics[name]
+        key=lambda name: (
+            validation_metrics[name][1],
+            validation_metrics[name][0]
+        )
     )
     results["selected_model"] = selected_variant
 
@@ -231,40 +398,80 @@ def main():
         model = build_model(variant)
         fit_data = pd.concat([train, validation])
         model.fit(fit_data["text"], fit_data["label"])
-        predictions = model.predict(test["text"])
-        confidence = model.predict_proba(test["text"]).max(axis=1)
+        test_predictions = list(model.predict(test["text"]))
+        test_confidence = [
+            float(value)
+            for value in model.predict_proba(test["text"]).max(axis=1)
+        ]
         results["models"][variant] = metrics_for(
             test["label"].to_numpy(),
-            predictions,
+            test_predictions,
             test_formats
         )
-        threshold = results["threshold_selection"]["models"][variant][
-            "selected_threshold"
-        ]
-        automatic = confidence >= threshold
-        errors = predictions != test["label"].to_numpy()
-        automatic_count = int(automatic.sum())
-        automatic_errors = int((automatic & errors).sum())
-        results["models"][variant]["test_cascade"] = {
-            "confidence_threshold": threshold,
-            "automatic_count": automatic_count,
-            "review_count": len(test) - automatic_count,
-            "automatic_errors": automatic_errors,
-            "automatic_error_rate": (
-                automatic_errors / automatic_count if automatic_count else 0.0
+        selection = results["threshold_selection"]["models"][variant]
+        by_scheme = {}
+        for scheme_name in THRESHOLD_SCHEMES:
+            scheme = selection["schemes"][scheme_name]
+            thresholds = scheme["thresholds"]
+            if scheme_name == "global":
+                thresholds = thresholds["all"]
+            scheme_mask = automatic_mask(
+                test_predictions,
+                test_confidence,
+                test_scripts,
+                scheme_name,
+                thresholds
             )
+            by_scheme[scheme_name] = {
+                "thresholds": scheme["thresholds"],
+                **cascade_summary(
+                    test["label"].to_numpy(),
+                    test_predictions,
+                    scheme_mask
+                )
+            }
+        results["models"][variant]["test_cascade_by_scheme"] = by_scheme
+        selected_thresholds = selection["selected_thresholds"]
+        if selection["selected_scheme"] == "global":
+            selected_thresholds = selected_thresholds["all"]
+        mask = automatic_mask(
+            test_predictions,
+            test_confidence,
+            test_scripts,
+            selection["selected_scheme"],
+            selected_thresholds
+        )
+        cascade = {
+            "scheme": selection["selected_scheme"],
+            "thresholds": selection["selected_thresholds"],
+            **cascade_summary(
+                test["label"].to_numpy(), test_predictions, mask
+            ),
+            "by_script": {
+                script: cascade_summary(
+                    [label for label, s in zip(test["label"], test_scripts)
+                     if s == script],
+                    [pred for pred, s in zip(test_predictions, test_scripts)
+                     if s == script],
+                    [auto for auto, s in zip(mask, test_scripts)
+                     if s == script]
+                )
+                for script in FORMATS
+            }
         }
+        results["models"][variant]["test_cascade"] = cascade
         results["test_errors"][variant] = [
             {
                 "id": int(row.id),
                 "format": row.format,
                 "text": row.text,
                 "true_label": row.label,
-                "predicted_label": predictions[index],
-                "confidence": float(confidence[index])
+                "predicted_label": test_predictions[index],
+                "confidence": test_confidence[index],
+                "automatic": mask[index]
             }
             for index, row in enumerate(test.itertuples(index=False))
-            if row.label != predictions[index]
+            if row.label != test_predictions[index]
         ]
 
     results["out_of_fold_errors"][selected_variant] = out_of_fold_errors(

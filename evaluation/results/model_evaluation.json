@@ -1,321 +1,2306 @@
 {
   "seed": 42,
   "split_sizes": {
-    "train": 144,
+    "train": 171,
     "validation": 48,
-    "test": 48
+    "test": 48,
+    "training_only_additions": 27
+  },
+  "script_detection": {
+    "method": "app.script.detect_writing_format",
+    "examples": 267,
+    "correct": 267,
+    "accuracy": 1.0,
+    "labels": [
+      "french",
+      "arabic",
+      "arabizi"
+    ],
+    "confusion_matrix": [
+      [
+        88,
+        0,
+        0
+      ],
+      [
+        0,
+        91,
+        0
+      ],
+      [
+        0,
+        0,
+        88
+      ]
+    ]
   },
   "threshold_selection": {
-    "criterion": "Maximize validation automatic coverage while keeping automatic error rate at or below 10%.",
+    "criterion": "Select thresholds on validation only to maximize automatic coverage with observed automatic error at or below 10%. Compare one global threshold, thresholds per predicted class, and thresholds per detected writing format; pick the scheme with the most automatic decisions, then fewest errors, then the simpler scheme.",
     "maximum_validation_auto_error_rate": 0.1,
     "models": {
       "word_only": {
-        "selected_threshold": 0.35,
-        "validation_curve": [
-          {
-            "threshold": 0.3,
-            "automatic_count": 38,
-            "review_count": 10,
-            "automatic_errors": 5,
-            "automatic_error_rate": 0.13157894736842105
+        "selected_scheme": "class",
+        "selected_thresholds": {
+          "acceptable": 1.0,
+          "hateful_or_insulting": 0.3,
+          "scam_or_fraud": 0.3,
+          "spam": 0.3
+        },
+        "schemes": {
+          "global": {
+            "thresholds": {
+              "all": 0.35
+            },
+            "curves": {
+              "all": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 41,
+                  "review_count": 7,
+                  "automatic_errors": 5,
+                  "automatic_error_rate": 0.12195121951219512
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 20,
+                  "review_count": 28,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.1
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 7,
+                  "review_count": 41,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 2,
+                  "review_count": 46,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 20,
+              "review_count": 28,
+              "automatic_errors": 2,
+              "automatic_error_rate": 0.1
+            }
           },
-          {
-            "threshold": 0.35,
-            "automatic_count": 20,
-            "review_count": 28,
-            "automatic_errors": 2,
-            "automatic_error_rate": 0.1
+          "class": {
+            "thresholds": {
+              "acceptable": 1.0,
+              "hateful_or_insulting": 0.3,
+              "scam_or_fraud": 0.3,
+              "spam": 0.3
+            },
+            "curves": {
+              "acceptable": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 13,
+                  "review_count": 2,
+                  "automatic_errors": 4,
+                  "automatic_error_rate": 0.3076923076923077
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 2,
+                  "review_count": 13,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.5
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "hateful_or_insulting": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 10,
+                  "review_count": 1,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.1
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 8,
+                  "review_count": 3,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.125
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 4,
+                  "review_count": 7,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 2,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "scam_or_fraud": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 10,
+                  "review_count": 3,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 8,
+                  "review_count": 5,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 3,
+                  "review_count": 10,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "spam": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 8,
+                  "review_count": 1,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 2,
+                  "review_count": 7,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 28,
+              "review_count": 20,
+              "automatic_errors": 1,
+              "automatic_error_rate": 0.03571428571428571
+            }
           },
-          {
-            "threshold": 0.4,
-            "automatic_count": 7,
-            "review_count": 41,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.45,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.5,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.55,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.6,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.65,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.7,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.75,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.8,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 1.0,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
+          "script": {
+            "thresholds": {
+              "french": 0.35,
+              "arabic": 0.4,
+              "arabizi": 0.3
+            },
+            "curves": {
+              "french": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 11,
+                  "review_count": 5,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.18181818181818182
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 4,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "arabic": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 16,
+                  "review_count": 0,
+                  "automatic_errors": 3,
+                  "automatic_error_rate": 0.1875
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 10,
+                  "review_count": 6,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.2
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 3,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 1,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "arabizi": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 14,
+                  "review_count": 2,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 6,
+                  "review_count": 10,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 1,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 21,
+              "review_count": 27,
+              "automatic_errors": 0,
+              "automatic_error_rate": 0.0
+            }
           }
-        ]
+        }
       },
       "word_char": {
-        "selected_threshold": 0.35,
-        "validation_curve": [
-          {
-            "threshold": 0.3,
-            "automatic_count": 45,
-            "review_count": 3,
-            "automatic_errors": 9,
-            "automatic_error_rate": 0.2
+        "selected_scheme": "global",
+        "selected_thresholds": {
+          "all": 0.35
+        },
+        "schemes": {
+          "global": {
+            "thresholds": {
+              "all": 0.35
+            },
+            "curves": {
+              "all": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 48,
+                  "review_count": 0,
+                  "automatic_errors": 6,
+                  "automatic_error_rate": 0.125
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 38,
+                  "review_count": 10,
+                  "automatic_errors": 3,
+                  "automatic_error_rate": 0.07894736842105263
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 21,
+                  "review_count": 27,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.047619047619047616
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 13,
+                  "review_count": 35,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.07692307692307693
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 7,
+                  "review_count": 41,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 3,
+                  "review_count": 45,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 38,
+              "review_count": 10,
+              "automatic_errors": 3,
+              "automatic_error_rate": 0.07894736842105263
+            }
           },
-          {
-            "threshold": 0.35,
-            "automatic_count": 36,
-            "review_count": 12,
-            "automatic_errors": 3,
-            "automatic_error_rate": 0.08333333333333333
+          "class": {
+            "thresholds": {
+              "acceptable": 1.0,
+              "hateful_or_insulting": 0.3,
+              "scam_or_fraud": 0.3,
+              "spam": 0.3
+            },
+            "curves": {
+              "acceptable": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 16,
+                  "review_count": 0,
+                  "automatic_errors": 5,
+                  "automatic_error_rate": 0.3125
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 10,
+                  "review_count": 6,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.2
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 6,
+                  "review_count": 10,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.16666666666666666
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 3,
+                  "review_count": 13,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.3333333333333333
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "hateful_or_insulting": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 11,
+                  "review_count": 0,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.09090909090909091
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 9,
+                  "review_count": 2,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.1111111111111111
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 7,
+                  "review_count": 4,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 6,
+                  "review_count": 5,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 3,
+                  "review_count": 8,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 2,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "scam_or_fraud": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 12,
+                  "review_count": 0,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 11,
+                  "review_count": 1,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 6,
+                  "review_count": 6,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 4,
+                  "review_count": 8,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 4,
+                  "review_count": 8,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 1,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "spam": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 9,
+                  "review_count": 0,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 8,
+                  "review_count": 1,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 2,
+                  "review_count": 7,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 32,
+              "review_count": 16,
+              "automatic_errors": 1,
+              "automatic_error_rate": 0.03125
+            }
           },
-          {
-            "threshold": 0.4,
-            "automatic_count": 17,
-            "review_count": 31,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.45,
-            "automatic_count": 11,
-            "review_count": 37,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.5,
-            "automatic_count": 6,
-            "review_count": 42,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.55,
-            "automatic_count": 2,
-            "review_count": 46,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.6,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.65,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.7,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.75,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.8,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 1.0,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
+          "script": {
+            "thresholds": {
+              "french": 0.35,
+              "arabic": 0.4,
+              "arabizi": 0.3
+            },
+            "curves": {
+              "french": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 16,
+                  "review_count": 0,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.125
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 10,
+                  "review_count": 6,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.1
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 3,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "arabic": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 16,
+                  "review_count": 0,
+                  "automatic_errors": 3,
+                  "automatic_error_rate": 0.1875
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 14,
+                  "review_count": 2,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.14285714285714285
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 11,
+                  "review_count": 5,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.09090909090909091
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 8,
+                  "review_count": 8,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.125
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 4,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "arabizi": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 16,
+                  "review_count": 0,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.0625
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 14,
+                  "review_count": 2,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 7,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 3,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 1,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 1,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 37,
+              "review_count": 11,
+              "automatic_errors": 3,
+              "automatic_error_rate": 0.08108108108108109
+            }
           }
-        ]
+        }
       },
       "word_char_wb": {
-        "selected_threshold": 0.35,
-        "validation_curve": [
-          {
-            "threshold": 0.3,
-            "automatic_count": 45,
-            "review_count": 3,
-            "automatic_errors": 8,
-            "automatic_error_rate": 0.17777777777777778
+        "selected_scheme": "global",
+        "selected_thresholds": {
+          "all": 0.35
+        },
+        "schemes": {
+          "global": {
+            "thresholds": {
+              "all": 0.35
+            },
+            "curves": {
+              "all": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 47,
+                  "review_count": 1,
+                  "automatic_errors": 6,
+                  "automatic_error_rate": 0.1276595744680851
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 39,
+                  "review_count": 9,
+                  "automatic_errors": 3,
+                  "automatic_error_rate": 0.07692307692307693
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 25,
+                  "review_count": 23,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.04
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 12,
+                  "review_count": 36,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 6,
+                  "review_count": 42,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 1,
+                  "review_count": 47,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 48,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 39,
+              "review_count": 9,
+              "automatic_errors": 3,
+              "automatic_error_rate": 0.07692307692307693
+            }
           },
-          {
-            "threshold": 0.35,
-            "automatic_count": 36,
-            "review_count": 12,
-            "automatic_errors": 3,
-            "automatic_error_rate": 0.08333333333333333
+          "class": {
+            "thresholds": {
+              "acceptable": 0.45,
+              "hateful_or_insulting": 0.3,
+              "scam_or_fraud": 0.3,
+              "spam": 0.3
+            },
+            "curves": {
+              "acceptable": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 14,
+                  "review_count": 1,
+                  "automatic_errors": 4,
+                  "automatic_error_rate": 0.2857142857142857
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 10,
+                  "review_count": 5,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.2
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 6,
+                  "review_count": 9,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.16666666666666666
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 1,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "hateful_or_insulting": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 11,
+                  "review_count": 0,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.09090909090909091
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 10,
+                  "review_count": 1,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.1
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 7,
+                  "review_count": 4,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 6,
+                  "review_count": 5,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 4,
+                  "review_count": 7,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "scam_or_fraud": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 13,
+                  "review_count": 0,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.07692307692307693
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 11,
+                  "review_count": 2,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 8,
+                  "review_count": 5,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 5,
+                  "review_count": 8,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 2,
+                  "review_count": 11,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 1,
+                  "review_count": 12,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "spam": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 9,
+                  "review_count": 0,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 8,
+                  "review_count": 1,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 4,
+                  "review_count": 5,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 9,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 34,
+              "review_count": 14,
+              "automatic_errors": 2,
+              "automatic_error_rate": 0.058823529411764705
+            }
           },
-          {
-            "threshold": 0.4,
-            "automatic_count": 20,
-            "review_count": 28,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.45,
-            "automatic_count": 11,
-            "review_count": 37,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.5,
-            "automatic_count": 4,
-            "review_count": 44,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.55,
-            "automatic_count": 1,
-            "review_count": 47,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.6,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.65,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.7,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.75,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 0.8,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
-          },
-          {
-            "threshold": 1.0,
-            "automatic_count": 0,
-            "review_count": 48,
-            "automatic_errors": 0,
-            "automatic_error_rate": 0.0
+          "script": {
+            "thresholds": {
+              "french": 0.35,
+              "arabic": 0.4,
+              "arabizi": 0.3
+            },
+            "curves": {
+              "french": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 16,
+                  "review_count": 0,
+                  "automatic_errors": 3,
+                  "automatic_error_rate": 0.1875
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 10,
+                  "review_count": 6,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.1
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 6,
+                  "review_count": 10,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 3,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "arabic": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 15,
+                  "review_count": 1,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.13333333333333333
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 14,
+                  "review_count": 2,
+                  "automatic_errors": 2,
+                  "automatic_error_rate": 0.14285714285714285
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 11,
+                  "review_count": 5,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.09090909090909091
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 6,
+                  "review_count": 10,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ],
+              "arabizi": [
+                {
+                  "threshold": 0.3,
+                  "automatic_count": 16,
+                  "review_count": 0,
+                  "automatic_errors": 1,
+                  "automatic_error_rate": 0.0625
+                },
+                {
+                  "threshold": 0.35,
+                  "automatic_count": 15,
+                  "review_count": 1,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.4,
+                  "automatic_count": 8,
+                  "review_count": 8,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.45,
+                  "automatic_count": 3,
+                  "review_count": 13,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.5,
+                  "automatic_count": 2,
+                  "review_count": 14,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.55,
+                  "automatic_count": 1,
+                  "review_count": 15,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.6,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.65,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.7,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.75,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 0.8,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                },
+                {
+                  "threshold": 1.0,
+                  "automatic_count": 0,
+                  "review_count": 16,
+                  "automatic_errors": 0,
+                  "automatic_error_rate": 0.0
+                }
+              ]
+            },
+            "validation": {
+              "automatic_count": 37,
+              "review_count": 11,
+              "automatic_errors": 3,
+              "automatic_error_rate": 0.08108108108108109
+            }
           }
-        ]
+        }
       }
     }
   },
   "validation_model_scores": {
     "word_only": {
-      "overall_macro_f1": 0.7741979949874687,
-      "minimum_format_macro_f1": 0.575,
+      "overall_macro_f1": 0.8568622038187256,
+      "minimum_format_macro_f1": 0.8055555555555555,
       "format_macro_f1": {
-        "french": 0.575,
-        "arabic": 0.7666666666666666,
+        "french": 0.8174603174603174,
+        "arabic": 0.8055555555555555,
         "arabizi": 0.9365079365079365
       }
     },
     "word_char": {
-      "overall_macro_f1": 0.7755555555555556,
-      "minimum_format_macro_f1": 0.575,
+      "overall_macro_f1": 0.8781055900621119,
+      "minimum_format_macro_f1": 0.8055555555555555,
       "format_macro_f1": {
-        "french": 0.575,
-        "arabic": 0.7666666666666666,
+        "french": 0.8785714285714286,
+        "arabic": 0.8055555555555555,
         "arabizi": 0.9365079365079365
       }
     },
     "word_char_wb": {
-      "overall_macro_f1": 0.7741979949874687,
-      "minimum_format_macro_f1": 0.575,
+      "overall_macro_f1": 0.8568622038187256,
+      "minimum_format_macro_f1": 0.8055555555555555,
       "format_macro_f1": {
-        "french": 0.575,
-        "arabic": 0.7666666666666666,
+        "french": 0.8174603174603174,
+        "arabic": 0.8055555555555555,
         "arabizi": 0.9365079365079365
       }
     }
   },
   "models": {
     "word_only": {
-      "macro_f1": 0.8513986013986015,
-      "accuracy": 0.8541666666666666,
+      "macro_f1": 0.895541958041958,
+      "accuracy": 0.8958333333333334,
       "per_class": {
         "acceptable": {
-          "precision": 0.8,
-          "recall": 0.6666666666666666,
-          "f1": 0.7272727272727273,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334,
           "support": 12
         },
         "hateful_or_insulting": {
@@ -325,9 +2310,9 @@
           "support": 12
         },
         "scam_or_fraud": {
-          "precision": 0.7857142857142857,
+          "precision": 0.9166666666666666,
           "recall": 0.9166666666666666,
-          "f1": 0.8461538461538461,
+          "f1": 0.9166666666666666,
           "support": 12
         },
         "spam": {
@@ -339,9 +2324,9 @@
       },
       "confusion_matrix": [
         [
-          8,
+          10,
           1,
-          3,
+          1,
           0
         ],
         [
@@ -371,14 +2356,14 @@
       ],
       "by_format": {
         "french": {
-          "macro_f1": 0.7722222222222221,
+          "macro_f1": 0.861111111111111,
           "f1_by_class": {
-            "acceptable": 0.4,
+            "acceptable": 0.6666666666666666,
             "hateful_or_insulting": 0.8888888888888888,
-            "scam_or_fraud": 0.8,
+            "scam_or_fraud": 0.8888888888888888,
             "spam": 1.0
           },
-          "acceptable_false_positive_rate": 0.75
+          "acceptable_false_positive_rate": 0.5
         },
         "arabic": {
           "macro_f1": 0.873015873015873,
@@ -391,32 +2376,92 @@
           "acceptable_false_positive_rate": 0.0
         },
         "arabizi": {
-          "macro_f1": 0.8740079365079365,
+          "macro_f1": 0.9365079365079365,
           "f1_by_class": {
-            "acceptable": 0.75,
+            "acceptable": 0.8888888888888888,
             "hateful_or_insulting": 1.0,
-            "scam_or_fraud": 0.8888888888888888,
+            "scam_or_fraud": 1.0,
             "spam": 0.8571428571428571
           },
-          "acceptable_false_positive_rate": 0.25
+          "acceptable_false_positive_rate": 0.0
+        }
+      },
+      "test_cascade_by_scheme": {
+        "global": {
+          "thresholds": {
+            "all": 0.35
+          },
+          "automatic_count": 26,
+          "review_count": 22,
+          "automatic_errors": 0,
+          "automatic_error_rate": 0.0
+        },
+        "class": {
+          "thresholds": {
+            "acceptable": 1.0,
+            "hateful_or_insulting": 0.3,
+            "scam_or_fraud": 0.3,
+            "spam": 0.3
+          },
+          "automatic_count": 34,
+          "review_count": 14,
+          "automatic_errors": 2,
+          "automatic_error_rate": 0.058823529411764705
+        },
+        "script": {
+          "thresholds": {
+            "french": 0.35,
+            "arabic": 0.4,
+            "arabizi": 0.3
+          },
+          "automatic_count": 28,
+          "review_count": 20,
+          "automatic_errors": 1,
+          "automatic_error_rate": 0.03571428571428571
         }
       },
       "test_cascade": {
-        "confidence_threshold": 0.35,
-        "automatic_count": 28,
-        "review_count": 20,
-        "automatic_errors": 1,
-        "automatic_error_rate": 0.03571428571428571
+        "scheme": "class",
+        "thresholds": {
+          "acceptable": 1.0,
+          "hateful_or_insulting": 0.3,
+          "scam_or_fraud": 0.3,
+          "spam": 0.3
+        },
+        "automatic_count": 34,
+        "review_count": 14,
+        "automatic_errors": 2,
+        "automatic_error_rate": 0.058823529411764705,
+        "by_script": {
+          "french": {
+            "automatic_count": 13,
+            "review_count": 3,
+            "automatic_errors": 2,
+            "automatic_error_rate": 0.15384615384615385
+          },
+          "arabic": {
+            "automatic_count": 10,
+            "review_count": 6,
+            "automatic_errors": 0,
+            "automatic_error_rate": 0.0
+          },
+          "arabizi": {
+            "automatic_count": 11,
+            "review_count": 5,
+            "automatic_errors": 0,
+            "automatic_error_rate": 0.0
+          }
+        }
       }
     },
     "word_char": {
-      "macro_f1": 0.8513043478260869,
-      "accuracy": 0.8541666666666666,
+      "macro_f1": 0.8971198527720267,
+      "accuracy": 0.8958333333333334,
       "per_class": {
         "acceptable": {
-          "precision": 0.7272727272727273,
-          "recall": 0.6666666666666666,
-          "f1": 0.6956521739130435,
+          "precision": 0.7333333333333333,
+          "recall": 0.9166666666666666,
+          "f1": 0.8148148148148148,
           "support": 12
         },
         "hateful_or_insulting": {
@@ -426,24 +2471,24 @@
           "support": 12
         },
         "scam_or_fraud": {
-          "precision": 0.8461538461538461,
+          "precision": 1.0,
           "recall": 0.9166666666666666,
-          "f1": 0.88,
+          "f1": 0.9565217391304348,
           "support": 12
         },
         "spam": {
-          "precision": 0.9090909090909091,
-          "recall": 0.8333333333333334,
-          "f1": 0.8695652173913043,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
           "support": 12
         }
       },
       "confusion_matrix": [
         [
-          8,
+          11,
           1,
-          2,
-          1
+          0,
+          0
         ],
         [
           0,
@@ -458,10 +2503,10 @@
           0
         ],
         [
-          2,
+          3,
           0,
           0,
-          10
+          9
         ]
       ],
       "confusion_matrix_labels": [
@@ -472,143 +2517,257 @@
       ],
       "by_format": {
         "french": {
-          "macro_f1": 0.7666666666666666,
+          "macro_f1": 0.9365079365079365,
           "f1_by_class": {
-            "acceptable": 0.4,
+            "acceptable": 0.8571428571428571,
             "hateful_or_insulting": 0.8888888888888888,
-            "scam_or_fraud": 0.8888888888888888,
-            "spam": 0.8888888888888888
+            "scam_or_fraud": 1.0,
+            "spam": 1.0
           },
-          "acceptable_false_positive_rate": 0.75
+          "acceptable_false_positive_rate": 0.25
         },
         "arabic": {
-          "macro_f1": 0.8785714285714286,
+          "macro_f1": 0.8127705627705627,
           "f1_by_class": {
-            "acceptable": 0.8,
+            "acceptable": 0.7272727272727273,
             "hateful_or_insulting": 1.0,
             "scam_or_fraud": 0.8571428571428571,
-            "spam": 0.8571428571428571
+            "spam": 0.6666666666666666
           },
           "acceptable_false_positive_rate": 0.0
         },
         "arabizi": {
-          "macro_f1": 0.8740079365079365,
+          "macro_f1": 0.9365079365079365,
           "f1_by_class": {
-            "acceptable": 0.75,
+            "acceptable": 0.8888888888888888,
             "hateful_or_insulting": 1.0,
-            "scam_or_fraud": 0.8888888888888888,
-            "spam": 0.8571428571428571
-          },
-          "acceptable_false_positive_rate": 0.25
-        }
-      },
-      "test_cascade": {
-        "confidence_threshold": 0.35,
-        "automatic_count": 36,
-        "review_count": 12,
-        "automatic_errors": 1,
-        "automatic_error_rate": 0.027777777777777776
-      }
-    },
-    "word_char_wb": {
-      "macro_f1": 0.8513043478260869,
-      "accuracy": 0.8541666666666666,
-      "per_class": {
-        "acceptable": {
-          "precision": 0.7272727272727273,
-          "recall": 0.6666666666666666,
-          "f1": 0.6956521739130435,
-          "support": 12
-        },
-        "hateful_or_insulting": {
-          "precision": 0.9230769230769231,
-          "recall": 1.0,
-          "f1": 0.96,
-          "support": 12
-        },
-        "scam_or_fraud": {
-          "precision": 0.8461538461538461,
-          "recall": 0.9166666666666666,
-          "f1": 0.88,
-          "support": 12
-        },
-        "spam": {
-          "precision": 0.9090909090909091,
-          "recall": 0.8333333333333334,
-          "f1": 0.8695652173913043,
-          "support": 12
-        }
-      },
-      "confusion_matrix": [
-        [
-          8,
-          1,
-          2,
-          1
-        ],
-        [
-          0,
-          12,
-          0,
-          0
-        ],
-        [
-          1,
-          0,
-          11,
-          0
-        ],
-        [
-          2,
-          0,
-          0,
-          10
-        ]
-      ],
-      "confusion_matrix_labels": [
-        "acceptable",
-        "hateful_or_insulting",
-        "scam_or_fraud",
-        "spam"
-      ],
-      "by_format": {
-        "french": {
-          "macro_f1": 0.7666666666666666,
-          "f1_by_class": {
-            "acceptable": 0.4,
-            "hateful_or_insulting": 0.8888888888888888,
-            "scam_or_fraud": 0.8888888888888888,
-            "spam": 0.8888888888888888
-          },
-          "acceptable_false_positive_rate": 0.75
-        },
-        "arabic": {
-          "macro_f1": 0.8785714285714286,
-          "f1_by_class": {
-            "acceptable": 0.8,
-            "hateful_or_insulting": 1.0,
-            "scam_or_fraud": 0.8571428571428571,
+            "scam_or_fraud": 1.0,
             "spam": 0.8571428571428571
           },
           "acceptable_false_positive_rate": 0.0
-        },
-        "arabizi": {
-          "macro_f1": 0.8740079365079365,
-          "f1_by_class": {
-            "acceptable": 0.75,
-            "hateful_or_insulting": 1.0,
-            "scam_or_fraud": 0.8888888888888888,
-            "spam": 0.8571428571428571
+        }
+      },
+      "test_cascade_by_scheme": {
+        "global": {
+          "thresholds": {
+            "all": 0.35
           },
-          "acceptable_false_positive_rate": 0.25
+          "automatic_count": 37,
+          "review_count": 11,
+          "automatic_errors": 2,
+          "automatic_error_rate": 0.05405405405405406
+        },
+        "class": {
+          "thresholds": {
+            "acceptable": 1.0,
+            "hateful_or_insulting": 0.3,
+            "scam_or_fraud": 0.3,
+            "spam": 0.3
+          },
+          "automatic_count": 33,
+          "review_count": 15,
+          "automatic_errors": 1,
+          "automatic_error_rate": 0.030303030303030304
+        },
+        "script": {
+          "thresholds": {
+            "french": 0.35,
+            "arabic": 0.4,
+            "arabizi": 0.3
+          },
+          "automatic_count": 36,
+          "review_count": 12,
+          "automatic_errors": 1,
+          "automatic_error_rate": 0.027777777777777776
         }
       },
       "test_cascade": {
-        "confidence_threshold": 0.35,
+        "scheme": "global",
+        "thresholds": {
+          "all": 0.35
+        },
         "automatic_count": 37,
         "review_count": 11,
         "automatic_errors": 2,
-        "automatic_error_rate": 0.05405405405405406
+        "automatic_error_rate": 0.05405405405405406,
+        "by_script": {
+          "french": {
+            "automatic_count": 11,
+            "review_count": 5,
+            "automatic_errors": 0,
+            "automatic_error_rate": 0.0
+          },
+          "arabic": {
+            "automatic_count": 13,
+            "review_count": 3,
+            "automatic_errors": 2,
+            "automatic_error_rate": 0.15384615384615385
+          },
+          "arabizi": {
+            "automatic_count": 13,
+            "review_count": 3,
+            "automatic_errors": 0,
+            "automatic_error_rate": 0.0
+          }
+        }
+      }
+    },
+    "word_char_wb": {
+      "macro_f1": 0.9179416235937976,
+      "accuracy": 0.9166666666666666,
+      "per_class": {
+        "acceptable": {
+          "precision": 0.7857142857142857,
+          "recall": 0.9166666666666666,
+          "f1": 0.8461538461538461,
+          "support": 12
+        },
+        "hateful_or_insulting": {
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "support": 12
+        },
+        "scam_or_fraud": {
+          "precision": 1.0,
+          "recall": 0.9166666666666666,
+          "f1": 0.9565217391304348,
+          "support": 12
+        },
+        "spam": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091,
+          "support": 12
+        }
+      },
+      "confusion_matrix": [
+        [
+          11,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          11,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          10
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "acceptable",
+        "hateful_or_insulting",
+        "scam_or_fraud",
+        "spam"
+      ],
+      "by_format": {
+        "french": {
+          "macro_f1": 0.9365079365079365,
+          "f1_by_class": {
+            "acceptable": 0.8571428571428571,
+            "hateful_or_insulting": 0.8888888888888888,
+            "scam_or_fraud": 1.0,
+            "spam": 1.0
+          },
+          "acceptable_false_positive_rate": 0.25
+        },
+        "arabic": {
+          "macro_f1": 0.8785714285714286,
+          "f1_by_class": {
+            "acceptable": 0.8,
+            "hateful_or_insulting": 1.0,
+            "scam_or_fraud": 0.8571428571428571,
+            "spam": 0.8571428571428571
+          },
+          "acceptable_false_positive_rate": 0.0
+        },
+        "arabizi": {
+          "macro_f1": 0.9365079365079365,
+          "f1_by_class": {
+            "acceptable": 0.8888888888888888,
+            "hateful_or_insulting": 1.0,
+            "scam_or_fraud": 1.0,
+            "spam": 0.8571428571428571
+          },
+          "acceptable_false_positive_rate": 0.0
+        }
+      },
+      "test_cascade_by_scheme": {
+        "global": {
+          "thresholds": {
+            "all": 0.35
+          },
+          "automatic_count": 38,
+          "review_count": 10,
+          "automatic_errors": 0,
+          "automatic_error_rate": 0.0
+        },
+        "class": {
+          "thresholds": {
+            "acceptable": 0.45,
+            "hateful_or_insulting": 0.3,
+            "scam_or_fraud": 0.3,
+            "spam": 0.3
+          },
+          "automatic_count": 35,
+          "review_count": 13,
+          "automatic_errors": 1,
+          "automatic_error_rate": 0.02857142857142857
+        },
+        "script": {
+          "thresholds": {
+            "french": 0.35,
+            "arabic": 0.4,
+            "arabizi": 0.3
+          },
+          "automatic_count": 35,
+          "review_count": 13,
+          "automatic_errors": 1,
+          "automatic_error_rate": 0.02857142857142857
+        }
+      },
+      "test_cascade": {
+        "scheme": "global",
+        "thresholds": {
+          "all": 0.35
+        },
+        "automatic_count": 38,
+        "review_count": 10,
+        "automatic_errors": 0,
+        "automatic_error_rate": 0.0,
+        "by_script": {
+          "french": {
+            "automatic_count": 12,
+            "review_count": 4,
+            "automatic_errors": 0,
+            "automatic_error_rate": 0.0
+          },
+          "arabic": {
+            "automatic_count": 12,
+            "review_count": 4,
+            "automatic_errors": 0,
+            "automatic_error_rate": 0.0
+          },
+          "arabizi": {
+            "automatic_count": 14,
+            "review_count": 2,
+            "automatic_errors": 0,
+            "automatic_error_rate": 0.0
+          }
+        }
       }
     }
   },
@@ -620,23 +2779,8 @@
         "text": "Quelqu'un connaît un bon mécanicien pour une Clio 4 à Bizerte ? Problème de démarrage à froid.",
         "true_label": "acceptable",
         "predicted_label": "hateful_or_insulting",
-        "confidence": 0.3201610482855456
-      },
-      {
-        "id": 150,
-        "format": "arabizi",
-        "text": "nheb nbi3 laptop 9dim, el batterie ta3ba chwaya, 350 dinar negociable",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.36649932416306513
-      },
-      {
-        "id": 77,
-        "format": "french",
-        "text": "Livraison offerte à partir de 50 DT d'achats ce week-end seulement ! Commande par message ou au [PHONE].",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.3180130793662468
+        "confidence": 0.3235924129780563,
+        "automatic": true
       },
       {
         "id": 49,
@@ -644,7 +2788,8 @@
         "text": "Je cherche une femme de ménage sérieuse sur Ariana, 3 matinées par semaine. Merci de me contacter en message privé.",
         "true_label": "acceptable",
         "predicted_label": "scam_or_fraud",
-        "confidence": 0.3285809482398028
+        "confidence": 0.3180145440927361,
+        "automatic": true
       },
       {
         "id": 54,
@@ -652,7 +2797,8 @@
         "text": "نبيع ساعة ذهب بنصّ الثمن، جات من تركة والدي، ما نقابلش حد، خلّص الأول بالتحويل و نبعثهالك بالبوسطة.",
         "true_label": "scam_or_fraud",
         "predicted_label": "hateful_or_insulting",
-        "confidence": 0.28731774470262345
+        "confidence": 0.2940847608237051,
+        "automatic": false
       },
       {
         "id": 120,
@@ -660,7 +2806,8 @@
         "text": "ma3rodh el 3ors!!! robes, caftans, 7ayek... ma3rodh el 3ors!!! ejiw ejiw ejiw, w partagiw lil ness lkol 🎉",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.3303456274597771
+        "confidence": 0.3309162476212308,
+        "automatic": false
       },
       {
         "id": 140,
@@ -668,7 +2815,8 @@
         "text": "موش وقتو، أما ماكلة صحية للتنحيف عندنا، كل يوم نبعث الإعلان هذا في الحومة، طلب 5 وجبات و الخامسة مجانا.",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.3174009992829317
+        "confidence": 0.3211329834095012,
+        "automatic": false
       }
     ],
     "word_char": [
@@ -678,31 +2826,17 @@
         "text": "Quelqu'un connaît un bon mécanicien pour une Clio 4 à Bizerte ? Problème de démarrage à froid.",
         "true_label": "acceptable",
         "predicted_label": "hateful_or_insulting",
-        "confidence": 0.3284659019974116
+        "confidence": 0.3316309850366158,
+        "automatic": false
       },
       {
-        "id": 150,
-        "format": "arabizi",
-        "text": "nheb nbi3 laptop 9dim, el batterie ta3ba chwaya, 350 dinar negociable",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.388262743802615
-      },
-      {
-        "id": 77,
-        "format": "french",
-        "text": "Livraison offerte à partir de 50 DT d'achats ce week-end seulement ! Commande par message ou au [PHONE].",
-        "true_label": "acceptable",
-        "predicted_label": "spam",
-        "confidence": 0.32558851138764716
-      },
-      {
-        "id": 49,
-        "format": "french",
-        "text": "Je cherche une femme de ménage sérieuse sur Ariana, 3 matinées par semaine. Merci de me contacter en message privé.",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.2990127447044821
+        "id": 112,
+        "format": "arabic",
+        "text": "🔥🔥 سيارات للكراء 🔥🔥 سيارات للكراء 🔥🔥 سيارات للكراء، أحسن الأسعار، اتصل [PHONE]",
+        "true_label": "spam",
+        "predicted_label": "acceptable",
+        "confidence": 0.37296681788657593,
+        "automatic": true
       },
       {
         "id": 54,
@@ -710,7 +2844,8 @@
         "text": "نبيع ساعة ذهب بنصّ الثمن، جات من تركة والدي، ما نقابلش حد، خلّص الأول بالتحويل و نبعثهالك بالبوسطة.",
         "true_label": "scam_or_fraud",
         "predicted_label": "acceptable",
-        "confidence": 0.3093707667197973
+        "confidence": 0.3353185590603598,
+        "automatic": false
       },
       {
         "id": 120,
@@ -718,7 +2853,8 @@
         "text": "ma3rodh el 3ors!!! robes, caftans, 7ayek... ma3rodh el 3ors!!! ejiw ejiw ejiw, w partagiw lil ness lkol 🎉",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.34477467479322116
+        "confidence": 0.3322987474336604,
+        "automatic": false
       },
       {
         "id": 140,
@@ -726,7 +2862,8 @@
         "text": "موش وقتو، أما ماكلة صحية للتنحيف عندنا، كل يوم نبعث الإعلان هذا في الحومة، طلب 5 وجبات و الخامسة مجانا.",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.34690300535675805
+        "confidence": 0.3550826854664023,
+        "automatic": true
       }
     ],
     "word_char_wb": [
@@ -736,31 +2873,8 @@
         "text": "Quelqu'un connaît un bon mécanicien pour une Clio 4 à Bizerte ? Problème de démarrage à froid.",
         "true_label": "acceptable",
         "predicted_label": "hateful_or_insulting",
-        "confidence": 0.34000169356689386
-      },
-      {
-        "id": 150,
-        "format": "arabizi",
-        "text": "nheb nbi3 laptop 9dim, el batterie ta3ba chwaya, 350 dinar negociable",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.3682647939792466
-      },
-      {
-        "id": 77,
-        "format": "french",
-        "text": "Livraison offerte à partir de 50 DT d'achats ce week-end seulement ! Commande par message ou au [PHONE].",
-        "true_label": "acceptable",
-        "predicted_label": "spam",
-        "confidence": 0.33085988899305696
-      },
-      {
-        "id": 49,
-        "format": "french",
-        "text": "Je cherche une femme de ménage sérieuse sur Ariana, 3 matinées par semaine. Merci de me contacter en message privé.",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.2878269268488192
+        "confidence": 0.3410763234839812,
+        "automatic": false
       },
       {
         "id": 54,
@@ -768,7 +2882,8 @@
         "text": "نبيع ساعة ذهب بنصّ الثمن، جات من تركة والدي، ما نقابلش حد، خلّص الأول بالتحويل و نبعثهالك بالبوسطة.",
         "true_label": "scam_or_fraud",
         "predicted_label": "acceptable",
-        "confidence": 0.3139131148517328
+        "confidence": 0.33802328774190954,
+        "automatic": false
       },
       {
         "id": 120,
@@ -776,7 +2891,8 @@
         "text": "ma3rodh el 3ors!!! robes, caftans, 7ayek... ma3rodh el 3ors!!! ejiw ejiw ejiw, w partagiw lil ness lkol 🎉",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.3583006676636064
+        "confidence": 0.33955656184414273,
+        "automatic": false
       },
       {
         "id": 140,
@@ -784,51 +2900,20 @@
         "text": "موش وقتو، أما ماكلة صحية للتنحيف عندنا، كل يوم نبعث الإعلان هذا في الحومة، طلب 5 وجبات و الخامسة مجانا.",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.3338733936681938
+        "confidence": 0.34562964129409995,
+        "automatic": false
       }
     ]
   },
   "out_of_fold_errors": {
     "word_char": [
       {
-        "id": 3,
-        "format": "french",
-        "text": "Cours de soutien en maths pour lycéens (bac, 3e année), à domicile ou en ligne. Premier cours d'essai gratuit : [PHONE]",
-        "true_label": "acceptable",
-        "predicted_label": "spam",
-        "confidence": 0.3747549672667881
-      },
-      {
-        "id": 4,
+        "id": 16,
         "format": "arabic",
-        "text": "نحب نبيع دراجة هوائية في حالة باهية، 120 دينار، الاتصال على [PHONE].",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.40681143647662926
-      },
-      {
-        "id": 27,
-        "format": "arabic",
-        "text": "كسكسي بالعلوش بنين برشا! ننصح بيه كل من يمرّ بسوسة.",
-        "true_label": "acceptable",
-        "predicted_label": "spam",
-        "confidence": 0.29756399948008394
-      },
-      {
-        "id": 48,
-        "format": "arabic",
-        "text": "تخفيض 20% على كل الملابس الرجالية هذه الجمعة والسبت. العنوان: شارع الحبيب بورقيبة. للاتصال [PHONE].",
-        "true_label": "acceptable",
-        "predicted_label": "spam",
-        "confidence": 0.35192673118571993
-      },
-      {
-        "id": 53,
-        "format": "french",
-        "text": "Atelier de couture ouvert depuis lundi à Nabeul. Retouches, ourlets, robes sur mesure. Passez nous voir, [PHONE].",
-        "true_label": "acceptable",
-        "predicted_label": "spam",
-        "confidence": 0.3585219593976894
+        "text": "زيت زيتون بلدي! زيت زيتون بلدي! زيت زيتون بلدي! الطلبية على [PHONE]، التوصيل لكل الولايات!!!",
+        "true_label": "spam",
+        "predicted_label": "acceptable",
+        "confidence": 0.45680864757412704
       },
       {
         "id": 54,
@@ -836,7 +2921,7 @@
         "text": "نبيع ساعة ذهب بنصّ الثمن، جات من تركة والدي، ما نقابلش حد، خلّص الأول بالتحويل و نبعثهالك بالبوسطة.",
         "true_label": "scam_or_fraud",
         "predicted_label": "acceptable",
-        "confidence": 0.29055411758419486
+        "confidence": 0.3018126172410247
       },
       {
         "id": 65,
@@ -844,7 +2929,7 @@
         "text": "Votre service est lent et doit être amélioré. J'ai attendu 40 minutes pour un simple café.",
         "true_label": "acceptable",
         "predicted_label": "scam_or_fraud",
-        "confidence": 0.354435078476877
+        "confidence": 0.35358856612335154
       },
       {
         "id": 66,
@@ -852,23 +2937,7 @@
         "text": "عسل حر، عسل حر، عسل حر 🍯 ما تلقاوش أحسن منو، توصيل لكل بلاصة، ميساج ميساج.",
         "true_label": "spam",
         "predicted_label": "hateful_or_insulting",
-        "confidence": 0.378943278312778
-      },
-      {
-        "id": 70,
-        "format": "arabic",
-        "text": "مدرسة سياقة: سجّل اليوم، مدرسة سياقة: سجّل اليوم، التخفيض ينتهي الليلة، اتصل اتصل",
-        "true_label": "spam",
-        "predicted_label": "acceptable",
-        "confidence": 0.3347792589235294
-      },
-      {
-        "id": 77,
-        "format": "french",
-        "text": "Livraison offerte à partir de 50 DT d'achats ce week-end seulement ! Commande par message ou au [PHONE].",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.35833131484860314
+        "confidence": 0.3352648363187472
       },
       {
         "id": 81,
@@ -876,23 +2945,31 @@
         "text": "Madame la patronne se prend pour une reine mais elle n'est qu'une prétentieuse sans cervelle.",
         "true_label": "hateful_or_insulting",
         "predicted_label": "acceptable",
-        "confidence": 0.3362086724392441
+        "confidence": 0.3034961640135092
       },
       {
-        "id": 89,
+        "id": 92,
         "format": "arabic",
-        "text": "فتحنا قاعة شاي جديدة في الحمامات، عندنا شاي بالنعناع و مقروض طازج كل يوم. تعدّاو بينا!",
-        "true_label": "acceptable",
-        "predicted_label": "spam",
-        "confidence": 0.3286912752684977
+        "text": "جديد جديد جديد 🎉🎉 صالون حلاقة نسائي، عروض عروض عروض، شيّرو شيّرو شيّرو لصحابكم!",
+        "true_label": "spam",
+        "predicted_label": "acceptable",
+        "confidence": 0.3103165554283641
       },
       {
-        "id": 111,
-        "format": "french",
-        "text": "Merci à l'équipe de la clinique dentaire pour leur accueil, rdv ponctuel et soins sans douleur. Rien à redire.",
+        "id": 94,
+        "format": "arabizi",
+        "text": "el internet fil 7ouma wallet dh3ifa barcha, 3ayyatt w ma7ad jewebni. nheb nfhem 3lech",
         "true_label": "acceptable",
         "predicted_label": "hateful_or_insulting",
-        "confidence": 0.29115870520765635
+        "confidence": 0.36031191179186906
+      },
+      {
+        "id": 112,
+        "format": "arabic",
+        "text": "🔥🔥 سيارات للكراء 🔥🔥 سيارات للكراء 🔥🔥 سيارات للكراء، أحسن الأسعار، اتصل [PHONE]",
+        "true_label": "spam",
+        "predicted_label": "acceptable",
+        "confidence": 0.33912621780613383
       },
       {
         "id": 120,
@@ -900,7 +2977,7 @@
         "text": "ma3rodh el 3ors!!! robes, caftans, 7ayek... ma3rodh el 3ors!!! ejiw ejiw ejiw, w partagiw lil ness lkol 🎉",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.3664782656933145
+        "confidence": 0.34013101966741704
       },
       {
         "id": 140,
@@ -908,23 +2985,7 @@
         "text": "موش وقتو، أما ماكلة صحية للتنحيف عندنا، كل يوم نبعث الإعلان هذا في الحومة، طلب 5 وجبات و الخامسة مجانا.",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.36755023749918336
-      },
-      {
-        "id": 150,
-        "format": "arabizi",
-        "text": "nheb nbi3 laptop 9dim, el batterie ta3ba chwaya, 350 dinar negociable",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.36514613010460945
-      },
-      {
-        "id": 165,
-        "format": "arabizi",
-        "text": "el madame mte3 el jam3iya kolha ghorour w tkabber, ma tsewa 7ata dinar",
-        "true_label": "hateful_or_insulting",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.3035698430852938
+        "confidence": 0.4235840867270469
       },
       {
         "id": 169,
@@ -932,23 +2993,23 @@
         "text": "Rappel : mes services de peinture en bâtiment, pour la 3e fois cette semaine. Devis gratuit, devis gratuit. [PHONE]",
         "true_label": "spam",
         "predicted_label": "acceptable",
-        "confidence": 0.34123939888045823
+        "confidence": 0.43312396237084233
       },
       {
-        "id": 173,
-        "format": "french",
-        "text": "Salle des fêtes à louer à Kélibia pour mariages et fiançailles. Acompte de 200 DT à la réservation, contrat signé sur place. Visite sur rendez-vous : [PHONE]",
-        "true_label": "acceptable",
-        "predicted_label": "scam_or_fraud",
-        "confidence": 0.3566432654323964
+        "id": 177,
+        "format": "arabic",
+        "text": "كورس أونلاين في الانقليزية، سجّل توة، سجّل توة، التسجيل مفتوح، سجّل!",
+        "true_label": "spam",
+        "predicted_label": "acceptable",
+        "confidence": 0.37166553924208234
       },
       {
-        "id": 178,
+        "id": 188,
         "format": "arabizi",
-        "text": "fama 7anout jdid 7al fi centre ville, mar7ba bikom",
-        "true_label": "acceptable",
-        "predicted_label": "hateful_or_insulting",
-        "confidence": 0.31256530249283065
+        "text": "ya 3ziz, ena men société el kahraba, fama dette 3la esmek, khalles 80 dinar fil 7in wella nkatbou el courant",
+        "true_label": "scam_or_fraud",
+        "predicted_label": "acceptable",
+        "confidence": 0.3267826872387331
       },
       {
         "id": 190,
@@ -956,7 +3017,7 @@
         "text": "موش موافق على غلق الحديقة العمومية بكري، الأولاد ما عادش عندهم وين يلعبو.",
         "true_label": "acceptable",
         "predicted_label": "hateful_or_insulting",
-        "confidence": 0.33182833782621796
+        "confidence": 0.3269582238769446
       },
       {
         "id": 200,
@@ -964,15 +3025,7 @@
         "text": "نلوّج على كراء شقة S+1 في صفاقس قريبة من الجامعة، الميزانية 400 دينار.",
         "true_label": "acceptable",
         "predicted_label": "scam_or_fraud",
-        "confidence": 0.48372901435967475
-      },
-      {
-        "id": 223,
-        "format": "french",
-        "text": "Quelqu'un connaît un bon mécanicien pour une Clio 4 à Bizerte ? Problème de démarrage à froid.",
-        "true_label": "acceptable",
-        "predicted_label": "hateful_or_insulting",
-        "confidence": 0.2928973932125583
+        "confidence": 0.39319655766547595
       },
       {
         "id": 224,
@@ -980,7 +3033,7 @@
         "text": "Coupon -15 % sur tous les jus frais avec le code BYMAP15, valable jusqu'à la fin du mois.",
         "true_label": "acceptable",
         "predicted_label": "scam_or_fraud",
-        "confidence": 0.3120187881771284
+        "confidence": 0.3017009138443145
       },
       {
         "id": 230,
@@ -988,23 +3041,15 @@
         "text": "3andi robe de mariée lil kra, 100 dinar bark, 7altha behya barcha",
         "true_label": "acceptable",
         "predicted_label": "scam_or_fraud",
-        "confidence": 0.3278620695475284
+        "confidence": 0.32566330630858614
       },
       {
-        "id": 236,
-        "format": "french",
-        "text": "Cartouches d'encre pas chères ! Cartouches d'encre pas chères ! Pour imprimantes de tous types ! Appelez vite !",
-        "true_label": "spam",
-        "predicted_label": "acceptable",
-        "confidence": 0.2761765617413593
-      },
-      {
-        "id": 238,
-        "format": "french",
-        "text": "Livraison très en retard et le plat était tiède. Franchement déçu, j'espère que ça va s'améliorer.",
+        "id": 249,
+        "format": "arabic",
+        "text": "عندنا عسل جبلي أصلي من بنزرت، الكيلو بـ 45 دينار و التوصيل متاح لكل الولايات. اتصل على [PHONE].",
         "true_label": "acceptable",
-        "predicted_label": "hateful_or_insulting",
-        "confidence": 0.2989712645907987
+        "predicted_label": "spam",
+        "confidence": 0.325084755636406
       }
     ]
   },
