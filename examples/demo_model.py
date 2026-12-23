@@ -1,4 +1,9 @@
+import sys
+from pathlib import Path
+
 import joblib
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 # Load the trained model
 model = joblib.load("models/classifier.joblib")

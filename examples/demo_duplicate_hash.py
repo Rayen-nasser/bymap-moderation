@@ -3,15 +3,18 @@
 
 Run from the repository root:
 
-    python test_duplicate_hash.py
+    python examples/demo_duplicate_hash.py
 
 The graded, reproducible evaluation lives in ``visual/evaluate_duplicates.py``;
 this script is only a quick interactive check.
 """
 
+import sys
 from pathlib import Path
 
 from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from visual.duplicate_detection import (
     DUPLICATE_DISTANCE_THRESHOLD,
