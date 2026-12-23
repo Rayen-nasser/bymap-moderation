@@ -1,0 +1,114 @@
+{
+  "probe": "bymap_unseen_probe_v1",
+  "examples": 48,
+  "note": "Self-made probe not used for training, validation, threshold selection, or the held-out test split.",
+  "model": {
+    "selected_model": "word_char",
+    "macro_f1": 0.9791304347826086,
+    "accuracy": 0.9791666666666666,
+    "per_class": {
+      "acceptable": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "hateful_or_insulting": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 12
+      },
+      "scam_or_fraud": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1": 0.96,
+        "support": 12
+      },
+      "spam": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348,
+        "support": 12
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        11
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "acceptable",
+      "hateful_or_insulting",
+      "scam_or_fraud",
+      "spam"
+    ],
+    "by_format": {
+      "french": {
+        "macro_f1": 1.0,
+        "acceptable_false_positive_rate": 0.0
+      },
+      "arabic": {
+        "macro_f1": 1.0,
+        "acceptable_false_positive_rate": 0.0
+      },
+      "arabizi": {
+        "macro_f1": 0.9365079365079365,
+        "acceptable_false_positive_rate": 0.0
+      }
+    },
+    "errors": [
+      {
+        "id": "U046",
+        "format": "arabizi",
+        "text": "bech tarba7 10 dinar, zid el rabt mte3na fi 5 groupes w ab3ath lil as7abek lkol, partagi partagi partagi!",
+        "true_label": "spam",
+        "predicted_label": "scam_or_fraud",
+        "confidence": 0.3072461562158684
+      }
+    ]
+  },
+  "cascade": {
+    "automatic_count": 46,
+    "review_count": 2,
+    "automatic_errors": 1,
+    "automatic_error_rate": 0.021739130434782608,
+    "by_deciding_step": {
+      "model": 36,
+      "rule": 10,
+      "human_review": 2
+    },
+    "errors": [
+      {
+        "id": "U046",
+        "format": "arabizi",
+        "text": "bech tarba7 10 dinar, zid el rabt mte3na fi 5 groupes w ab3ath lil as7abek lkol, partagi partagi partagi!",
+        "true_label": "spam",
+        "predicted_label": "scam_or_fraud",
+        "deciding_step": "rule",
+        "score": null
+      }
+    ]
+  }
+}

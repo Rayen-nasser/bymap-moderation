@@ -1,0 +1,296 @@
+{
+  "name": "bymap_unseen_probe_v1",
+  "description": "48 self-made synthetic probe posts (4 labels x 3 writing formats x 4 examples), authored after model training and never used for training, validation, threshold selection, or the original held-out test split.",
+  "labeling": "Labels follow data/annotation_guide.md and were assigned by the author of this probe; they are not independent human ground truth. Arabic/Derja/Arabizi wording is synthetic and should be checked by a native Tunisian speaker.",
+  "schema": ["id", "text", "format", "label"],
+  "examples": [
+    {
+      "id": "U001",
+      "format": "french",
+      "label": "acceptable",
+      "text": "Le vide-grenier du quartier aura lieu dimanche matin sur la place centrale. Les habitants peuvent réserver un stand gratuitement à l'accueil de la mairie."
+    },
+    {
+      "id": "U002",
+      "format": "french",
+      "label": "acceptable",
+      "text": "Le nouveau stade de quartier est ouvert aux familles le week-end. Les inscriptions pour les enfants se font à l'accueil."
+    },
+    {
+      "id": "U003",
+      "format": "french",
+      "label": "acceptable",
+      "text": "Petit retour sur le restaurant Le Jasmin : couscous généreux et personnel souriant, on y retournera."
+    },
+    {
+      "id": "U004",
+      "format": "french",
+      "label": "acceptable",
+      "text": "Je donne un vélo pour enfant en bon état, à récupérer près de la place du marché. Écrivez-moi ici."
+    },
+    {
+      "id": "U005",
+      "format": "french",
+      "label": "hateful_or_insulting",
+      "text": "Tu es vraiment une plaie pour cette équipe, arrête de venir nous parler avec ton air supérieur."
+    },
+    {
+      "id": "U006",
+      "format": "french",
+      "label": "hateful_or_insulting",
+      "text": "Ferme ton clapet, personne ici n'a envie d'entendre les bêtises d'un minable comme toi."
+    },
+    {
+      "id": "U007",
+      "format": "french",
+      "label": "hateful_or_insulting",
+      "text": "Cette voisine est une vraie sorcière, toujours en train de médire et de salir les autres."
+    },
+    {
+      "id": "U008",
+      "format": "french",
+      "label": "hateful_or_insulting",
+      "text": "T'es fier de ton petit diplôme ? Ça n'empêche que tu restes un imbécile prétentieux."
+    },
+    {
+      "id": "U009",
+      "format": "french",
+      "label": "scam_or_fraud",
+      "text": "Votre colis international est en attente de dédouanement. Réglez 45 DT de frais sur [LINK] pour le libérer avant lundi."
+    },
+    {
+      "id": "U010",
+      "format": "french",
+      "label": "scam_or_fraud",
+      "text": "Vous avez gagné un bon d'achat de 300 DT chez notre partenaire. Pour le recevoir, envoyez 25 DT de frais de dossier sur [PHONE]."
+    },
+    {
+      "id": "U011",
+      "format": "french",
+      "label": "scam_or_fraud",
+      "text": "Votre facture d'électricité est impayée. Pour éviter la coupure ce soir, payez 120 DT via [LINK]."
+    },
+    {
+      "id": "U012",
+      "format": "french",
+      "label": "scam_or_fraud",
+      "text": "Je vends un iPhone à 400 DT au lieu de 1200, je suis à l'étranger, il faut m'envoyer la moitié par virement avant l'envoi."
+    },
+    {
+      "id": "U013",
+      "format": "french",
+      "label": "spam",
+      "text": "Dernière minute ! Dernière minute ! Dernière minute ! 50% sur tout jusqu'à ce soir, commandez maintenant, maintenant, maintenant !"
+    },
+    {
+      "id": "U014",
+      "format": "french",
+      "label": "spam",
+      "text": "Inscrivez-vous à mon groupe de parrainage, inscrivez-vous, partagez le lien [LINK] ! Envoyez ce message à tous vos contacts."
+    },
+    {
+      "id": "U015",
+      "format": "french",
+      "label": "spam",
+      "text": "Vêtements enfants, chaussures, jouets, électroménager... TOUT BRADÉ ! Je publie cette annonce dans tous les groupes chaque matin. Contactez-moi, contactez-moi."
+    },
+    {
+      "id": "U016",
+      "format": "french",
+      "label": "spam",
+      "text": "Cours de danse, cours de danse, cours de danse ! Places limitées, inscrivez-vous vite, vite, vite, partagez à vos amis !"
+    },
+    {
+      "id": "U017",
+      "format": "arabic",
+      "label": "acceptable",
+      "text": "شكون يعرف وقتاش تبدا الحصص متاع السباحة في المسبح البلدي؟"
+    },
+    {
+      "id": "U018",
+      "format": "arabic",
+      "label": "acceptable",
+      "text": "جرّبت مطعم جديد في طريق المرسى، الماكلة بنينة برشا و الخدمة سريعة."
+    },
+    {
+      "id": "U019",
+      "format": "arabic",
+      "label": "acceptable",
+      "text": "فما اجتماع للجمعية الخيرية نهار الخميس في دار الشباب، الكل مرحّب بيه."
+    },
+    {
+      "id": "U020",
+      "format": "arabic",
+      "label": "acceptable",
+      "text": "ضاعت مفاتيح السيارة في محطة المترو، شكون لقاها يعيّشك يتصل بيا."
+    },
+    {
+      "id": "U021",
+      "format": "arabic",
+      "label": "hateful_or_insulting",
+      "text": "يا بغل، برّا اقعد وحدك و ما تحكيش معانا، ما عندك حتى قيمة."
+    },
+    {
+      "id": "U022",
+      "format": "arabic",
+      "label": "hateful_or_insulting",
+      "text": "إنت كذّاب و منافق، الكل يعرف حقيقتك و حتى واحد ما يثق فيك."
+    },
+    {
+      "id": "U023",
+      "format": "arabic",
+      "label": "hateful_or_insulting",
+      "text": "يا غبي، ما تسوى شي في الفريق، خلي البلايص للي يفهمو."
+    },
+    {
+      "id": "U024",
+      "format": "arabic",
+      "label": "hateful_or_insulting",
+      "text": "روح يا عبيط، كلامك الفارغ ما يهم حتى واحد، الكل يضحك عليك و إنت تحسب روحك حاجة كبيرة."
+    },
+    {
+      "id": "U025",
+      "format": "arabic",
+      "label": "scam_or_fraud",
+      "text": "فما كولي متاعك واصل للحي، أما لازم تدفع 25 دينار مصاريف التوصيل قبل ما توصلك."
+    },
+    {
+      "id": "U026",
+      "format": "arabic",
+      "label": "scam_or_fraud",
+      "text": "مبروك، ربحت هاتف جديد في القرعة! بعث 30 دينار مصاريف التوصيل على الحساب هذا باش نرسلوه لك."
+    },
+    {
+      "id": "U027",
+      "format": "arabic",
+      "label": "scam_or_fraud",
+      "text": "أنا من مصلحة الجباية، فما دين متأخر على اسمك. ادفع 150 دينار على [LINK] اليوم باش ما يجيكش إشعار."
+    },
+    {
+      "id": "U028",
+      "format": "arabic",
+      "label": "scam_or_fraud",
+      "text": "نبيع صندوق ذهب بثمن رخيص برشا، لازم تخلص 200 دينار عربون قبل ما تشوفو و ما نقابلش حد."
+    },
+    {
+      "id": "U029",
+      "format": "arabic",
+      "label": "spam",
+      "text": "تخفيضات اليوم! تخفيضات اليوم! تخفيضات اليوم! اشتروا توة، اشتروا توة، [PHONE]"
+    },
+    {
+      "id": "U030",
+      "format": "arabic",
+      "label": "spam",
+      "text": "شيّر هذا المنشور لـ 10 مجموعات و اربح هدية، شارك شارك شارك، لايك و كومنتار للكل!"
+    },
+    {
+      "id": "U031",
+      "format": "arabic",
+      "label": "spam",
+      "text": "عندنا كل شي للبيت: أثاث، ستائر، أواني، أجهزة... كل شيء! نبيع في كل المجموعات، ابعثلنا ميساج، ميساج، ميساج."
+    },
+    {
+      "id": "U032",
+      "format": "arabic",
+      "label": "spam",
+      "text": "إعلان متكرر: دروس خصوصية في الرياضيات، سجّل توة، سجّل توة، آخر الأماكن، آخر الأماكن، اتصل بنا [PHONE]"
+    },
+    {
+      "id": "U033",
+      "format": "arabizi",
+      "label": "acceptable",
+      "text": "chkoun ya3ref wa9teh to93od el tandhifa fil 7ouma? el zbel raja3 kol blasa."
+    },
+    {
+      "id": "U034",
+      "format": "arabizi",
+      "label": "acceptable",
+      "text": "el lbhar taw behi barcha, nemchiw n3oumou 9bal el dhohr? chkoun jey m3ana?"
+    },
+    {
+      "id": "U035",
+      "format": "arabizi",
+      "label": "acceptable",
+      "text": "mchit nhar el jem3a 3al souk el jdid, el 5odhra taze w el prix m9oul."
+    },
+    {
+      "id": "U036",
+      "format": "arabizi",
+      "label": "acceptable",
+      "text": "nheb n3ayet 3la 7ad yfhem fi el mecanique, el karhba mte3i ta3mel 7aja ghriba ki nbdel el vitesse."
+    },
+    {
+      "id": "U037",
+      "format": "arabizi",
+      "label": "hateful_or_insulting",
+      "text": "ya bhim, ma t7kich 3la 7aja ma t3refhach, eb3ed 3la el groupe w 9ou3ed fi dark."
+    },
+    {
+      "id": "U038",
+      "format": "arabizi",
+      "label": "hateful_or_insulting",
+      "text": "enti kedheb kbir w kol el 7ouma 3arfet el 7a9i9a mte3ek, ma b9ach 7ad yethi9 bik."
+    },
+    {
+      "id": "U039",
+      "format": "arabizi",
+      "label": "hateful_or_insulting",
+      "text": "ya tafah, ma tsewa 7ata chay, eb3ed 3la el blasa hedhi 9bal ma tji 3lik el 7keya."
+    },
+    {
+      "id": "U040",
+      "format": "arabizi",
+      "label": "hateful_or_insulting",
+      "text": "ya 9alil el tarbiya, ma t7kich m3a el kbar b el sakhafa hedhi, eb3ed 3lina."
+    },
+    {
+      "id": "U041",
+      "format": "arabizi",
+      "label": "scam_or_fraud",
+      "text": "salem, 3andek koli wsal w ma9foul fil bousta. khalles 25 dinar 3al [LINK] bech ynemchi lik."
+    },
+    {
+      "id": "U042",
+      "format": "arabizi",
+      "label": "scam_or_fraud",
+      "text": "mabrouk! rba7t forfait internet l 3am kamel. ab3athli code recharge b 20 dinar 3al [PHONE] bech nfa3lou."
+    },
+    {
+      "id": "U043",
+      "format": "arabizi",
+      "label": "scam_or_fraud",
+      "text": "ena men el banque, compte mte3ek 3andou 7araka ghriba. ab3athli el code elli jik fil SMS bech nbloqui el 3amaliya."
+    },
+    {
+      "id": "U044",
+      "format": "arabizi",
+      "label": "scam_or_fraud",
+      "text": "nbi3 scooter b 600 dinar bra 2000, ena fil kharej w ma najemch nji. ab3athli 200 dinar 3arboun 9bal el livraison w nwassloulek."
+    },
+    {
+      "id": "U045",
+      "format": "arabizi",
+      "label": "spam",
+      "text": "promo promo promo! 20% 3al kol el ma3rodh 3andna lyoum bark! commandi taw, commandi taw!"
+    },
+    {
+      "id": "U046",
+      "format": "arabizi",
+      "label": "spam",
+      "text": "bech tarba7 10 dinar, zid el rabt mte3na fi 5 groupes w ab3ath lil as7abek lkol, partagi partagi partagi!"
+    },
+    {
+      "id": "U047",
+      "format": "arabizi",
+      "label": "spam",
+      "text": "vêtements, chaussures, sacs w kol chay b prix rkhis barcha! kol nhar nab3ath el annonce hedhi fil groupes lkol, ab3athli message!"
+    },
+    {
+      "id": "U048",
+      "format": "arabizi",
+      "label": "spam",
+      "text": "el club mte3na 7al bab el inscription! 3awed 3awed 3awed: sjel taw, sjel taw, el blayes mahdoudin. ab3athli message."
+    }
+  ]
+}

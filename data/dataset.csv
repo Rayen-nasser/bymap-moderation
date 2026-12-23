@@ -239,3 +239,31 @@ id,text,format,label
 238,"Livraison très en retard et le plat était tiède. Franchement déçu, j'espère que ça va s'améliorer.",french,acceptable
 239,"Pauvre type, tu passes ta vie à critiquer les autres alors que tu n'as jamais rien réussi.",french,hateful_or_insulting
 240,"el 7afla taw 3al 3 w nos fi mal3ab el 7ay, el 7odhour bel blech w kol wa7ed yjib ma3ah chay",arabizi,acceptable
+241,"Vente directe de miel de montagne à Béja : pot d'un kilo à 25 DT, livraison possible à Tunis et Sousse. Commandez au [PHONE].",french,acceptable
+242,"Nouveau salon de coiffure à La Marsa, coupe femme 20 DT et brushing offert pour la première visite. Sur rendez-vous au [PHONE].",french,acceptable
+243,"Notre boulangerie propose chaque matin des croissants pur beurre et du pain complet. Ouvert dès 6h, promo -10 % avant 8h.",french,acceptable
+244,"Atelier de menuiserie à Sfax : fabrication de meubles sur mesure et réparation de portes. Devis gratuit, appelez le [PHONE].",french,acceptable
+245,"Prof de physique-chimie pour élèves du lycée, séances individuelles à domicile le week-end. 35 DT la séance, contact par message.",french,acceptable
+246,"Vends tapis berbère fait main, 180 x 120 cm, très bon état, 220 DT. Retrait à Gabès ou envoi par livraison.",french,acceptable
+247,"Le restaurant Chez Mongi lance son menu du jour à 12 DT, entrée, plat et dessert. Places disponibles ce midi, réservation au [PHONE].",french,acceptable
+248,"Cours de poterie pour adultes au centre culturel de Nabeul, quatre séances par mois pour 80 DT. Matériel fourni, inscriptions ouvertes.",french,acceptable
+249,عندنا عسل جبلي أصلي من بنزرت، الكيلو بـ 45 دينار و التوصيل متاح لكل الولايات. اتصل على [PHONE].,arabic,acceptable
+250,حلّ صالون حلاقة جديد في المرسى، الحلاقة بـ 12 دينار و أول زيارة فيها تخفيض. المواعيد بالحجز على [PHONE].,arabic,acceptable
+251,مخبزة الحي تبيع خبز كامل و كعك بالزبدة كل صباح من 6 صباحاً. فما عرض خاص على الكمية قبل 8.,arabic,acceptable
+252,ورشة نجارة في صفاقس تعمل موبيليا على المقاس و تصلح الأبواب. التسعيرة مجانية، اتصل بنا على [PHONE].,arabic,acceptable
+253,أستاذ رياضيات يقدّم دروس خصوصية للباكالوريا في المنزل نهار السبت و الأحد. الحصة بـ 30 دينار، التسجيل مفتوح.,arabic,acceptable
+254,نبيع زربية تقليدية مصنوعة باليد، المقاس 2 في 3 أمتار، 350 دينار. التسليم في قابس أو نرسلها بالتوصيل.,arabic,acceptable
+255,مطعم دار السلام في سوسة يقدّم منيو الغداء بـ 15 دينار: مقبلات و طبق رئيسي و حلوة. الأماكن محدودة اليوم.,arabic,acceptable
+256,دورة خزف للكبار في المركز الثقافي بنابل، أربع حصص في الشهر بـ 70 دينار و الأدوات متوفرة. باب التسجيل مفتوح.,arabic,acceptable
+257,"3andna 3sel jebli men Beja, el kilo b 40 dinar w el livraison mawjouda l Tunis w Sousse. ittasel 3al [PHONE].",arabizi,acceptable
+258,"7all saloon coiffure jdid fil Marsa, el coupe b 15 dinar w promo -20% 3al el visite el lowla. 7ajez taw 3al [PHONE].",arabizi,acceptable
+259,el boulangerie mte3 el 7ay tabi3 khobz kamil w ka3ek b zebda kol sba7 men 6. fama promo 3al 9ouffa 9bal 8.,arabizi,acceptable
+260,"atelier menuiserie fi Sfax ya3mel meubles 3al mesura w yselle7 el biban. devis gratuit, 3ayyet 3al [PHONE].",arabizi,acceptable
+261,"prof maths lil bac, seances privees fil dar nhar es-sebt w el 7ad. el seance b 30 dinar, ab3athli message bech tinscri.",arabizi,acceptable
+262,"nbi3 tapis berbere msanou3 b l'id, 2 m x 3 m, 320 dinar. retrait a Gabes aw livraison b 15 dinar.",arabizi,acceptable
+263,"restaurant Dar Es-Salem fi Sousse, menu el ghedwa b 15 dinar: entree, plat principal w dessert. les places mahdouda lyoum, 7ajez taw.",arabizi,acceptable
+264,"cours de poterie lil kbar fi centre culturel Nabeul, 4 seances fil chher b 70 dinar w el materiel mawjoud. bab el inscription 7al.",arabizi,acceptable
+265,"عرض اليوم
+تخفيضات على زيت الزيتون",arabic,acceptable
+266,عرض اليوم: تخفيضات على زيت الزيتون البلدي في محلنا، القارورة بسعر 18 دينار. اتصل على [PHONE].,arabic,acceptable
+267,عرض اليوم! عرض اليوم! تخفيضات على زيت الزيتون! اتصل توة توة توة [PHONE]!,arabic,spam
