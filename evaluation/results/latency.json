@@ -1,0 +1,36 @@
+{
+  "environment": {
+    "python": "3.10.22",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "processor": "unknown"
+  },
+  "targets_ms": {
+    "text_p95": 100.0,
+    "image_p95": 15000.0,
+    "rationale": "Text moderation must feel synchronous (<100 ms p95). Image moderation runs OCR and should be queued asynchronously; a 15 s p95 budget keeps a worker responsive."
+  },
+  "text_cascade": {
+    "requests": 267,
+    "mean_ms": 4.735,
+    "p50_ms": 5.241,
+    "p95_ms": 7.359,
+    "p99_ms": 8.825,
+    "max_ms": 11.308
+  },
+  "text_api": {
+    "requests": 30,
+    "mean_ms": 10.658,
+    "p50_ms": 11.492,
+    "p95_ms": 13.054,
+    "p99_ms": 14.069,
+    "max_ms": 14.069
+  },
+  "ocr_single_image_ms": {
+    "01_french_poster.png": 6321.1,
+    "09_arabic_poster.png": 6027.1
+  },
+  "meets_targets": {
+    "text_cascade": true,
+    "text_api": true
+  }
+}
