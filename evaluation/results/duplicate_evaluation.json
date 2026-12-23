@@ -1,0 +1,3217 @@
+{
+  "hash": "multi-scale dHash 8x8 (64 bits per scale), scales [1.0, 0.9, 0.8], distance = min over pairs",
+  "originals": [
+    "01_french_poster.png",
+    "03_french_dark.png",
+    "06_arabizi_offer.png",
+    "08_arabizi_edge.png",
+    "09_arabic_poster.png"
+  ],
+  "variants": [
+    "jpeg_q30",
+    "jpeg_q10",
+    "resized_half",
+    "resized_large",
+    "cropped_8pct",
+    "brighter"
+  ],
+  "threshold_selection": {
+    "criterion": "Most permissive threshold that produces zero false merges on the self-made negative pairs.",
+    "selected_threshold": 6,
+    "true_positive_rate": 1.0,
+    "false_positive_rate": 0.0,
+    "maximum_positive_distance": 6,
+    "minimum_negative_distance": 7,
+    "candidates": [
+      {
+        "threshold": 0,
+        "true_positives": 23,
+        "positives": 30,
+        "true_positive_rate": 0.7666666666666667,
+        "false_positives": 0,
+        "negatives": 490,
+        "false_positive_rate": 0.0
+      },
+      {
+        "threshold": 1,
+        "true_positives": 24,
+        "positives": 30,
+        "true_positive_rate": 0.8,
+        "false_positives": 0,
+        "negatives": 490,
+        "false_positive_rate": 0.0
+      },
+      {
+        "threshold": 2,
+        "true_positives": 24,
+        "positives": 30,
+        "true_positive_rate": 0.8,
+        "false_positives": 0,
+        "negatives": 490,
+        "false_positive_rate": 0.0
+      },
+      {
+        "threshold": 3,
+        "true_positives": 24,
+        "positives": 30,
+        "true_positive_rate": 0.8,
+        "false_positives": 0,
+        "negatives": 490,
+        "false_positive_rate": 0.0
+      },
+      {
+        "threshold": 4,
+        "true_positives": 27,
+        "positives": 30,
+        "true_positive_rate": 0.9,
+        "false_positives": 0,
+        "negatives": 490,
+        "false_positive_rate": 0.0
+      },
+      {
+        "threshold": 5,
+        "true_positives": 29,
+        "positives": 30,
+        "true_positive_rate": 0.9666666666666667,
+        "false_positives": 0,
+        "negatives": 490,
+        "false_positive_rate": 0.0
+      },
+      {
+        "threshold": 6,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 0,
+        "negatives": 490,
+        "false_positive_rate": 0.0
+      },
+      {
+        "threshold": 7,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 1,
+        "negatives": 490,
+        "false_positive_rate": 0.0020408163265306124
+      },
+      {
+        "threshold": 8,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 1,
+        "negatives": 490,
+        "false_positive_rate": 0.0020408163265306124
+      },
+      {
+        "threshold": 9,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 2,
+        "negatives": 490,
+        "false_positive_rate": 0.004081632653061225
+      },
+      {
+        "threshold": 10,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 2,
+        "negatives": 490,
+        "false_positive_rate": 0.004081632653061225
+      },
+      {
+        "threshold": 11,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 9,
+        "negatives": 490,
+        "false_positive_rate": 0.018367346938775512
+      },
+      {
+        "threshold": 12,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 33,
+        "negatives": 490,
+        "false_positive_rate": 0.0673469387755102
+      },
+      {
+        "threshold": 13,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 51,
+        "negatives": 490,
+        "false_positive_rate": 0.10408163265306122
+      },
+      {
+        "threshold": 14,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 60,
+        "negatives": 490,
+        "false_positive_rate": 0.12244897959183673
+      },
+      {
+        "threshold": 15,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 97,
+        "negatives": 490,
+        "false_positive_rate": 0.19795918367346937
+      },
+      {
+        "threshold": 16,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 99,
+        "negatives": 490,
+        "false_positive_rate": 0.20204081632653062
+      },
+      {
+        "threshold": 17,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 140,
+        "negatives": 490,
+        "false_positive_rate": 0.2857142857142857
+      },
+      {
+        "threshold": 18,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 148,
+        "negatives": 490,
+        "false_positive_rate": 0.3020408163265306
+      },
+      {
+        "threshold": 19,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 180,
+        "negatives": 490,
+        "false_positive_rate": 0.3673469387755102
+      },
+      {
+        "threshold": 20,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 233,
+        "negatives": 490,
+        "false_positive_rate": 0.47551020408163264
+      },
+      {
+        "threshold": 21,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 282,
+        "negatives": 490,
+        "false_positive_rate": 0.5755102040816327
+      },
+      {
+        "threshold": 22,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 303,
+        "negatives": 490,
+        "false_positive_rate": 0.6183673469387755
+      },
+      {
+        "threshold": 23,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 309,
+        "negatives": 490,
+        "false_positive_rate": 0.6306122448979592
+      },
+      {
+        "threshold": 24,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 354,
+        "negatives": 490,
+        "false_positive_rate": 0.7224489795918367
+      },
+      {
+        "threshold": 25,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 426,
+        "negatives": 490,
+        "false_positive_rate": 0.8693877551020408
+      },
+      {
+        "threshold": 26,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 437,
+        "negatives": 490,
+        "false_positive_rate": 0.8918367346938776
+      },
+      {
+        "threshold": 27,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 453,
+        "negatives": 490,
+        "false_positive_rate": 0.9244897959183673
+      },
+      {
+        "threshold": 28,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 483,
+        "negatives": 490,
+        "false_positive_rate": 0.9857142857142858
+      },
+      {
+        "threshold": 29,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 487,
+        "negatives": 490,
+        "false_positive_rate": 0.9938775510204082
+      },
+      {
+        "threshold": 30,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 488,
+        "negatives": 490,
+        "false_positive_rate": 0.9959183673469387
+      },
+      {
+        "threshold": 31,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 489,
+        "negatives": 490,
+        "false_positive_rate": 0.9979591836734694
+      },
+      {
+        "threshold": 32,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 489,
+        "negatives": 490,
+        "false_positive_rate": 0.9979591836734694
+      },
+      {
+        "threshold": 33,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 489,
+        "negatives": 490,
+        "false_positive_rate": 0.9979591836734694
+      },
+      {
+        "threshold": 34,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 489,
+        "negatives": 490,
+        "false_positive_rate": 0.9979591836734694
+      },
+      {
+        "threshold": 35,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 489,
+        "negatives": 490,
+        "false_positive_rate": 0.9979591836734694
+      },
+      {
+        "threshold": 36,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 489,
+        "negatives": 490,
+        "false_positive_rate": 0.9979591836734694
+      },
+      {
+        "threshold": 37,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 38,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 39,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 40,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 41,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 42,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 43,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 44,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 45,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 46,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 47,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 48,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 49,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 50,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 51,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 52,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 53,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 54,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 55,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 56,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 57,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 58,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 59,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 60,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 61,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 62,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 63,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      },
+      {
+        "threshold": 64,
+        "true_positives": 30,
+        "positives": 30,
+        "true_positive_rate": 1.0,
+        "false_positives": 490,
+        "negatives": 490,
+        "false_positive_rate": 1.0
+      }
+    ]
+  },
+  "positives": [
+    {
+      "original": "01_french_poster.png",
+      "variant": "jpeg_q30",
+      "distance": 0
+    },
+    {
+      "original": "01_french_poster.png",
+      "variant": "jpeg_q10",
+      "distance": 0
+    },
+    {
+      "original": "01_french_poster.png",
+      "variant": "resized_half",
+      "distance": 0
+    },
+    {
+      "original": "01_french_poster.png",
+      "variant": "resized_large",
+      "distance": 0
+    },
+    {
+      "original": "01_french_poster.png",
+      "variant": "cropped_8pct",
+      "distance": 6
+    },
+    {
+      "original": "01_french_poster.png",
+      "variant": "brighter",
+      "distance": 5
+    },
+    {
+      "original": "03_french_dark.png",
+      "variant": "jpeg_q30",
+      "distance": 0
+    },
+    {
+      "original": "03_french_dark.png",
+      "variant": "jpeg_q10",
+      "distance": 0
+    },
+    {
+      "original": "03_french_dark.png",
+      "variant": "resized_half",
+      "distance": 0
+    },
+    {
+      "original": "03_french_dark.png",
+      "variant": "resized_large",
+      "distance": 0
+    },
+    {
+      "original": "03_french_dark.png",
+      "variant": "cropped_8pct",
+      "distance": 1
+    },
+    {
+      "original": "03_french_dark.png",
+      "variant": "brighter",
+      "distance": 0
+    },
+    {
+      "original": "06_arabizi_offer.png",
+      "variant": "jpeg_q30",
+      "distance": 0
+    },
+    {
+      "original": "06_arabizi_offer.png",
+      "variant": "jpeg_q10",
+      "distance": 0
+    },
+    {
+      "original": "06_arabizi_offer.png",
+      "variant": "resized_half",
+      "distance": 0
+    },
+    {
+      "original": "06_arabizi_offer.png",
+      "variant": "resized_large",
+      "distance": 0
+    },
+    {
+      "original": "06_arabizi_offer.png",
+      "variant": "cropped_8pct",
+      "distance": 5
+    },
+    {
+      "original": "06_arabizi_offer.png",
+      "variant": "brighter",
+      "distance": 4
+    },
+    {
+      "original": "08_arabizi_edge.png",
+      "variant": "jpeg_q30",
+      "distance": 0
+    },
+    {
+      "original": "08_arabizi_edge.png",
+      "variant": "jpeg_q10",
+      "distance": 0
+    },
+    {
+      "original": "08_arabizi_edge.png",
+      "variant": "resized_half",
+      "distance": 0
+    },
+    {
+      "original": "08_arabizi_edge.png",
+      "variant": "resized_large",
+      "distance": 0
+    },
+    {
+      "original": "08_arabizi_edge.png",
+      "variant": "cropped_8pct",
+      "distance": 0
+    },
+    {
+      "original": "08_arabizi_edge.png",
+      "variant": "brighter",
+      "distance": 0
+    },
+    {
+      "original": "09_arabic_poster.png",
+      "variant": "jpeg_q30",
+      "distance": 0
+    },
+    {
+      "original": "09_arabic_poster.png",
+      "variant": "jpeg_q10",
+      "distance": 0
+    },
+    {
+      "original": "09_arabic_poster.png",
+      "variant": "resized_half",
+      "distance": 0
+    },
+    {
+      "original": "09_arabic_poster.png",
+      "variant": "resized_large",
+      "distance": 0
+    },
+    {
+      "original": "09_arabic_poster.png",
+      "variant": "cropped_8pct",
+      "distance": 4
+    },
+    {
+      "original": "09_arabic_poster.png",
+      "variant": "brighter",
+      "distance": 4
+    }
+  ],
+  "negatives": [
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "03_french_dark.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "03_french_dark__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "03_french_dark__cropped_8pct.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "03_french_dark__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "03_french_dark__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "03_french_dark__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "03_french_dark__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 23
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "03_french_dark.png",
+      "distance": 23
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "03_french_dark__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "03_french_dark__cropped_8pct.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "03_french_dark__jpeg_q10.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "03_french_dark__jpeg_q30.jpg",
+      "distance": 23
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "03_french_dark__resized_half.png",
+      "distance": 23
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "03_french_dark__resized_large.png",
+      "distance": 23
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 7
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 15
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 11
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 13
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 21
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 21
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 21
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 15
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 15
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 15
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 14
+    },
+    {
+      "image_a": "01_french_poster__brighter.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 14
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "03_french_dark.png",
+      "distance": 26
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "03_french_dark__brighter.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "03_french_dark__cropped_8pct.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "03_french_dark__jpeg_q10.jpg",
+      "distance": 26
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "03_french_dark__jpeg_q30.jpg",
+      "distance": 26
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "03_french_dark__resized_half.png",
+      "distance": 26
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "03_french_dark__resized_large.png",
+      "distance": 26
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 18
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "03_french_dark.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "03_french_dark__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "03_french_dark__cropped_8pct.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "03_french_dark__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "03_french_dark__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "03_french_dark__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "03_french_dark__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 14
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "03_french_dark.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "03_french_dark__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "03_french_dark__cropped_8pct.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "03_french_dark__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "03_french_dark__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "03_french_dark__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "03_french_dark__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 14
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 21
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "03_french_dark.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "03_french_dark__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "03_french_dark__cropped_8pct.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "03_french_dark__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "03_french_dark__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "03_french_dark__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "03_french_dark__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 14
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__resized_half.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "03_french_dark.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "03_french_dark__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "03_french_dark__cropped_8pct.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "03_french_dark__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "03_french_dark__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "03_french_dark__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "03_french_dark__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 14
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 12
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 24
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "01_french_poster__resized_large.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 19
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 26
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 18
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 26
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__brighter.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 29
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 30
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 37
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 31
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 29
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 29
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 29
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 22
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 18
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 26
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 19
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 26
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 19
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 26
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_half.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "06_arabizi_offer.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "06_arabizi_offer__brighter.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "06_arabizi_offer__cropped_8pct.png",
+      "distance": 27
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "06_arabizi_offer__jpeg_q10.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "06_arabizi_offer__jpeg_q30.jpg",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "06_arabizi_offer__resized_half.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "06_arabizi_offer__resized_large.png",
+      "distance": 28
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 17
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 19
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 26
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 24
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 25
+    },
+    {
+      "image_a": "03_french_dark__resized_large.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 25
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 18
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 17
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 18
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 18
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 18
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 18
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 14
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 16
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 16
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 14
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 14
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 13
+    },
+    {
+      "image_a": "06_arabizi_offer__brighter.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 13
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 23
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_half.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "08_arabizi_edge.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "08_arabizi_edge__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "08_arabizi_edge__cropped_8pct.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "08_arabizi_edge__jpeg_q10.jpg",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "08_arabizi_edge__jpeg_q30.jpg",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "08_arabizi_edge__resized_half.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "08_arabizi_edge__resized_large.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 21
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 22
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 20
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 19
+    },
+    {
+      "image_a": "06_arabizi_offer__resized_large.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 19
+    },
+    {
+      "image_a": "08_arabizi_edge.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 11
+    },
+    {
+      "image_a": "08_arabizi_edge.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 17
+    },
+    {
+      "image_a": "08_arabizi_edge.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__brighter.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__brighter.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 11
+    },
+    {
+      "image_a": "08_arabizi_edge__brighter.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 17
+    },
+    {
+      "image_a": "08_arabizi_edge__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__brighter.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__brighter.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__brighter.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__cropped_8pct.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 13
+    },
+    {
+      "image_a": "08_arabizi_edge__cropped_8pct.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 9
+    },
+    {
+      "image_a": "08_arabizi_edge__cropped_8pct.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 13
+    },
+    {
+      "image_a": "08_arabizi_edge__cropped_8pct.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 13
+    },
+    {
+      "image_a": "08_arabizi_edge__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 13
+    },
+    {
+      "image_a": "08_arabizi_edge__cropped_8pct.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 13
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 11
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 17
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q10.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 11
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 17
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__jpeg_q30.jpg",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_half.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_half.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 11
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_half.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 17
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_half.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_half.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_half.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_large.png",
+      "image_b": "09_arabic_poster.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_large.png",
+      "image_b": "09_arabic_poster__brighter.png",
+      "distance": 11
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_large.png",
+      "image_b": "09_arabic_poster__cropped_8pct.png",
+      "distance": 17
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q10.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_large.png",
+      "image_b": "09_arabic_poster__jpeg_q30.jpg",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_large.png",
+      "image_b": "09_arabic_poster__resized_half.png",
+      "distance": 15
+    },
+    {
+      "image_a": "08_arabizi_edge__resized_large.png",
+      "image_b": "09_arabic_poster__resized_large.png",
+      "distance": 15
+    }
+  ]
+}
