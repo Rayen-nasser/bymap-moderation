@@ -217,49 +217,75 @@ restricts collection to `tests/`; the manual demo scripts live under
 
 ## Results and limitations
 
-On the fixed 48-example test split, the selected word+character model has
-macro F1 0.8971 and accuracy 0.8958; acceptable recall is 0.9167 and the
-format-specific acceptable false-positive rates are French 1/4 (25%), Arabic
-0/4, and Arabizi 0/4. With the validation-chosen global 0.35 threshold, 37/48
-test items were automatic with 2 automatic errors (5.4%) and the other 11
-require review. Rules flagged 47/60 scam examples in the dataset and none of
-the other 207 labelled examples; rule matches always go to human review.
+### Held-out test benchmark (original 240-row dataset)
 
-Representative single-offer commercial posts in Arabic and Arabizi are routed
-to `acceptable` above the review threshold, including the Arabic offer
-`عرض اليوم / تخفيضات على زيت الزيتون` (confidence 0.50) and the Arabizi offer
-`salem, 3andi promo / zit zitoun beldi / livraison disponible` (confidence
-0.37).
+The selected word+character model was evaluated on the fixed, stratified
+48-example test split, which was not used for training, model selection, or
+threshold selection.
 
-On the 48-example self-made unseen probe, the raw model scores macro F1 0.9791
-(47/48; one spam post is predicted `scam_or_fraud`). The full cascade makes 46
-automatic decisions with 1 error (a rule maps that spam post to
-`scam_or_fraud`) and routes 2 items to review. This probe was authored by the
-same author and is not independent human ground truth, so it is only a sanity
-check, not evidence of production accuracy.
+| Metric | Value |
+|---|---:|
+| Macro F1 | 0.8971 |
+| Accuracy | 0.8958 |
+| Acceptable recall | 0.9167 |
+| Acceptable false-positive rate (French / Arabic / Arabizi) | 25% (1/4) / 0% (0/4) / 0% (0/4) |
 
-The global threshold comes from only 48 validation items, so its margin over
-the other threshold schemes is not statistically meaningful; the test split
-and unseen probe were not used for model or threshold selection. The script
-detector is a simple heuristic: on the dataset it is 267/267 correct, but
-unseen text (for example mixed scripts or Latin brands containing digits) can
-be misclassified. The synthetic dataset and the appended examples remain
-small and templated. See the report for the full comparison.
+With the validation-selected global 0.35 threshold, 37/48 test items were
+decided automatically with 2 errors (5.4%), and the remaining 11 were routed
+to human review. The expanded rules flagged 47/60 scam examples and none of
+the other 207 labelled examples; rule matches always require human review.
 
-On ten simple synthetic OCR images, Arabic line recovery reduced mean CER from
-11.22% to 3.95% and WER from 10.42% to 3.75%; detection remained 100%. For the
-two Arabic samples, mean CER fell from 56.10% to 19.74%. One Arabic offer still
-lost its first line, so OCR is not yet reliable for Arabic/Derja. These results
-are a small smoke-test, not evidence of production accuracy.
+Representative single-offer commercial posts in Arabic and Arabizi are
+classified as `acceptable` above the review threshold, including the Arabic
+offer `عرض اليوم / تخفيضات على زيت الزيتون` (confidence 0.50) and the Arabizi
+offer `salem, 3andi promo / zit zitoun beldi / livraison disponible`
+(confidence 0.37).
 
-For reused-image detection, 30/30 cropped, resized, or recompressed variants
-of five posters matched their originals at a 6/64-bit threshold, while 0/490
-distinct-image pairs were merged (closest distinct pair: 7 bits). The one-bit
-separation margin on this small self-made set means the hash is a review
-signal, not proof of abuse.
+### Supplementary unseen probe
 
-Text moderation takes about 7.4 ms p95 in-process (13.1 ms p95 through the
-API), while OCR takes about 6.0–6.3 s per image on a single CPU; image
-moderation should be queued asynchronously in production. See the
-[evaluation report](report/selection-test-report.md) for per-image results,
-errors, and limitations.
+On the 48-example self-made probe (`data/unseen_test.json`), the raw model
+scores macro F1 0.9791 (47/48; one spam post is predicted `scam_or_fraud`).
+The full cascade makes 46 automatic decisions with 1 error (a rule maps that
+spam post to `scam_or_fraud`) and routes 2 items to review. This probe was
+authored by the same author as the training data and is not independent human
+ground truth, so it is a sanity check rather than production evidence.
+
+### Visual moderation
+
+- **OCR**: On ten synthetic images, Arabic line recovery reduced mean CER
+  from 11.22% to 3.95% and WER from 10.42% to 3.75%, with 10/10 text
+  detection. For the two Arabic samples, mean CER fell from 56.10% to 19.74%;
+  one Arabic offer still lost its first line, so Arabic/Derja OCR is not yet
+  reliable.
+- **Reused-image detection**: At a 6/64-bit threshold, 30/30 cropped,
+  resized, or recompressed variants of five posters matched their originals,
+  while 0/490 distinct-image pairs were merged (closest distinct pair: 7
+  bits). The one-bit separation margin means the hash is a review signal, not
+  proof of abuse.
+- **Latency**: Text moderation takes about 7.4 ms p95 in-process and 13.1 ms
+  p95 through the API; OCR takes about 6.0–6.3 s per image on a single CPU.
+  Image moderation should be queued asynchronously in production.
+
+### Limitations
+
+- Validation contains only 48 items, so the margin between threshold schemes
+  is not statistically meaningful; thresholds should be re-estimated as
+  validation data grows.
+- The script detector is a transparent heuristic: it is 267/267 correct on
+  the dataset, but mixed-script text or Latin brand names containing digits
+  can be misclassified.
+- The dataset is synthetic, small, and templated, including the training-only
+  additions. Automated checks cannot confirm that every label or Tunisian
+  Derja/Arabizi phrase is natural; native-speaker review is recommended before
+  real-world use.
+- Confidence scores are not calibrated, and the classifier is intended as a
+  triage signal rather than an autonomous enforcement decision.
+- OCR was tested only on clean, high-contrast generated images; noisy
+  backgrounds, mixed scripts, unusual fonts, and real camera photos remain
+  unvalidated and may fail silently.
+- Reused-image detection was evaluated on five synthetic posters with heavy
+  transforms and one-bit separation; templates, logos, rotations, flips, and
+  overlays were not covered.
+
+See the [evaluation report](report/selection-test-report.md) for full
+per-image results, error analysis, and the detailed threshold comparison.
