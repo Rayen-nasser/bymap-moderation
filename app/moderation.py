@@ -12,8 +12,8 @@ model = joblib.load("models/classifier.joblib")
 # Thresholds per predicted label, selected on the validation split only by
 # `python -m evaluation.evaluate_models` (seed 42, maximum validation automatic
 # error 10%). The one global threshold scheme (0.35) maximised validation
-# automatic coverage (40/48, 3 errors) compared with per-class thresholds
-# (39/48, 2 errors) and per-script thresholds (37/48, 2 errors). It is applied
+# automatic coverage (38/48, 3 errors) compared with per-class thresholds
+# (32/48, 1 error) and per-script thresholds (37/48, 3 errors). It is applied
 # uniformly to every class. Values must match
 # evaluation/results/model_evaluation.json (enforced by a test).
 CLASS_CONFIDENCE_THRESHOLDS = {

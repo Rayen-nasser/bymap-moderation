@@ -61,6 +61,39 @@ artifacts checked in as reproducible evidence; the commands below rebuild
 them. `visual/synthetic_samples/` contains the generated OCR fixtures and
 reference manifest.
 
+## How the cascade works
+
+`POST /moderate/text` runs the moderation cascade implemented in
+`app/moderation.py`:
+
+1. **Rules first** (`app/rules.py`): high-precision scam patterns such as a
+   phone number combined with a money-transfer request. If a rule matches, the
+   post is labelled `scam_or_fraud`, `deciding_step` is `rule`, and
+   `needs_review` is always `true` — rules never auto-block a user.
+2. **ML classifier** (`evaluation/modeling.py`): word and character TF-IDF
+   n-grams plus Logistic Regression predict one of the four labels and return a
+   confidence score (the highest class probability).
+3. **Confidence check**: if the score is at least the validation-chosen global
+   threshold (0.35), the result is an automatic `model` decision. Otherwise the
+   predicted label is returned with `deciding_step: "human_review"` and
+   `needs_review: true`.
+
+Images follow the same cascade after OCR: `POST /moderate/image` extracts text
+with Tesseract, then calls `moderate_text`.
+
+```mermaid
+flowchart TD
+    A["1. User submits text or image"] --> B{"Image?"}
+    B -- "Yes" --> C["OCR extracts text"]
+    B -- "No" --> D["2. Rule-based checks"]
+    C --> D
+    D -- "Rule matched" --> R["Human review (always required)"]
+    D -- "No match" --> E["3. TF-IDF + Logistic Regression"]
+    E --> F["4. Confidence / threshold check"]
+    F -- "Confidence ≥ 0.35" --> G["Automatic model decision"]
+    F -- "Confidence < 0.35" --> R
+```
+
 ## Requirements and installation
 
 Python 3.10+ and Tesseract 5 are required. Install Tesseract and its French and
